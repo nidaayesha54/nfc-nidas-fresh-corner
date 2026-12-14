@@ -1,0 +1,766 @@
+[
+  {
+    "name": "Zingerman's Delicatessen",
+    "country": "USA",
+    "city": "Ann Arbor",
+    "area": "Kerrytown District, 422 Detroit Street",
+    "cuisine": "Jewish-style deli / sandwiches",
+    "contact_type": "phone",
+    "contact": "734-663-3354",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "#2 Zingerman's Reuben",
+        "price_usd": 21.5
+      },
+      {
+        "name": "#48 Binny's Brooklyn Reuben",
+        "price_usd": 21.5
+      },
+      {
+        "name": "#81.5 Rick's 50/50 Mix",
+        "price_usd": 17.5
+      },
+      {
+        "name": "#18 Georgia Reuben",
+        "price_usd": 21.5
+      },
+      {
+        "name": "#73 Tarb's Tenacious Tenure",
+        "price_usd": 21.5
+      },
+      {
+        "name": "#74 Dave's Open Road",
+        "price_usd": 17.5
+      },
+      {
+        "name": "#84 Benno's Birdie",
+        "price_usd": 18.5
+      },
+      {
+        "name": "#13 Sherman's Sure Choice",
+        "price_usd": 21.5
+      },
+      {
+        "name": "#00 D-$'s Cuban Conundrum",
+        "price_usd": 20.5
+      },
+      {
+        "name": "#55 Gemini Rocks The House",
+        "price_usd": 16.5
+      }
+    ],
+    "source_urls": [
+      "https://www.zingermansdeli.com/menus/full-menu/",
+      "https://wanderlog.com/place/details/385322/zingermans-delicatessen"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "1982 se Ann Arbor ki iconic destination deli; Wanderlog par 4.5/5 rating aur hazaron reviews, Reuben khaas mashhoor (source: wanderlog.com)."
+  },
+  {
+    "name": "Hattie B's Hot Chicken",
+    "country": "USA",
+    "city": "Nashville",
+    "area": "Midtown, 112 19th Ave S",
+    "cuisine": "American / Southern hot chicken",
+    "contact_type": "phone",
+    "contact": "+1-615-802-5700",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Quarter Bird - Breast/Wing",
+        "price_usd": 12.0
+      },
+      {
+        "name": "Quarter Bird - Leg/Thigh",
+        "price_usd": 10.5
+      },
+      {
+        "name": "Half Bird - All White",
+        "price_usd": 17.5
+      },
+      {
+        "name": "Half Bird - All Dark",
+        "price_usd": 16.0
+      },
+      {
+        "name": "Half Bird",
+        "price_usd": 16.5
+      },
+      {
+        "name": "3 Fried Tenders",
+        "price_usd": 13.0
+      },
+      {
+        "name": "Fried Chicken Sandwich",
+        "price_usd": 12.0
+      },
+      {
+        "name": "3 Whole Wings",
+        "price_usd": 13.0
+      },
+      {
+        "name": "Dirty Bird Fries",
+        "price_usd": 9.5
+      },
+      {
+        "name": "Southern Salad",
+        "price_usd": 12.5
+      }
+    ],
+    "source_urls": [
+      "https://www.hattieb.com/menu-nashville-midtown",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g55229-d3859209-Reviews-or450-Hattie_B_s_Hot_Chicken-Nashville_Davidson_County_Tennessee.html"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Tripadvisor par 4.5/5 (4,999 reviews), Nashville restaurants mein #25 aur Travellers' Choice 2026 (source: tripadvisor.co.uk)."
+  },
+  {
+    "name": "The Salt Lick BBQ",
+    "country": "USA",
+    "city": "Driftwood",
+    "area": "18300 FM 1826, Austin ke qareeb",
+    "cuisine": "Texas barbecue",
+    "contact_type": "phone",
+    "contact": "512-858-4959",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Brisket Family Style",
+        "price_usd": 34.95
+      },
+      {
+        "name": "Turkey Family Style",
+        "price_usd": 32.95
+      },
+      {
+        "name": "Brisket plate",
+        "price_usd": 24.95
+      },
+      {
+        "name": "Pork Ribs plate",
+        "price_usd": 18.95
+      },
+      {
+        "name": "Bison Ribs plate",
+        "price_usd": 28.95
+      },
+      {
+        "name": "Beef Ribs plate",
+        "price_usd": 28.95
+      },
+      {
+        "name": "Turkey plate",
+        "price_usd": 19.95
+      },
+      {
+        "name": "Sausage plate",
+        "price_usd": 14.95
+      },
+      {
+        "name": "Chicken plate",
+        "price_usd": 18.95
+      },
+      {
+        "name": "Pulled Pork plate",
+        "price_usd": 17.95
+      }
+    ],
+    "source_urls": [
+      "https://www.saltlickbbq.com/driftwood-menu",
+      "https://www.saltlickbbq.com/faq",
+      "https://www.tripadvisor.ca/Restaurant_Review-g55764-d476522-Reviews-or60-Salt_Lick_BBQ-Driftwood_Texas.html"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Tripadvisor par 4.4/5 (3,491 reviews), Travellers' Choice; Texas BBQ ka mashhoor destination (source: tripadvisor.ca)."
+  },
+  {
+    "name": "Buddy's Pizza",
+    "country": "USA",
+    "city": "Detroit",
+    "area": "Six Mile and Conant, 17125 Conant St",
+    "cuisine": "Detroit-style pizza",
+    "contact_type": "phone",
+    "contact": "313-892-9001",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Detroit-Style Cheese Bread",
+        "price_usd": 9.99
+      },
+      {
+        "name": "Oven-Baked Meatballs",
+        "price_usd": 12.99
+      },
+      {
+        "name": "Garlic Bread",
+        "price_usd": 5.99
+      },
+      {
+        "name": "Basket of Fries",
+        "price_usd": 6.99
+      },
+      {
+        "name": "Buddy Wings",
+        "price_usd": 12.99
+      },
+      {
+        "name": "Mozzarella Sticks",
+        "price_usd": 10.99
+      },
+      {
+        "name": "Loaded Fries",
+        "price_usd": 11.99
+      },
+      {
+        "name": "Super 6 Mile, 4-Square",
+        "price_usd": 17.79
+      },
+      {
+        "name": "Eastern Market Veggie, 4-Square",
+        "price_usd": 16.79
+      },
+      {
+        "name": "Detroit PBS, 4-Square",
+        "price_usd": 15.79
+      }
+    ],
+    "source_urls": [
+      "https://buddyspizza.com/locations/detroit/",
+      "https://buddyspizza.com/wp-content/uploads/2025/05/Buddys_DineIn_Menu_6mile_Detroit_1224.pdf",
+      "https://www.freep.com/story/entertainment/dining/2026/12/08/buddys-pizza-new-menu-items-lower-prices/93128623007/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Detroit-style pizza ka originator; official menu ke mutabiq ye style 1946 mein Buddy's Rendezvous par born hua (source: buddyspizza.com, freep.com)."
+  },
+  {
+    "name": "The Varsity",
+    "country": "USA",
+    "city": "Atlanta",
+    "area": "Downtown Atlanta, 61 North Avenue",
+    "cuisine": "American drive-in / hot dogs and burgers",
+    "contact_type": "phone",
+    "contact": "404-881-1706",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Naked Dog (Plain)",
+        "price_usd": 2.65
+      },
+      {
+        "name": "Chili Dog (Mustard)",
+        "price_usd": 3.93
+      },
+      {
+        "name": "Cheese Dog",
+        "price_usd": 3.37
+      },
+      {
+        "name": "Slaw Dog",
+        "price_usd": 3.37
+      },
+      {
+        "name": "Chili Slaw Dog",
+        "price_usd": 4.64
+      },
+      {
+        "name": "Chili Cheese Dog",
+        "price_usd": 4.64
+      },
+      {
+        "name": "Chili Cheese Slaw Dog",
+        "price_usd": 5.36
+      },
+      {
+        "name": "French Fries",
+        "price_usd": 3.52
+      },
+      {
+        "name": "Onion Rings",
+        "price_usd": 3.62
+      },
+      {
+        "name": "Chili Cheese Fries",
+        "price_usd": 5.51
+      }
+    ],
+    "source_urls": [
+      "https://thevarsity.com/pages/the-varsity-atlanta",
+      "https://cdn.shopify.com/s/files/1/0627/0566/4220/files/Varsity_Menu_Atlanta_CURRENT.pdf?v=1795631769"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Official site ke mutabiq 1928 mein khula world-famous original location, world's largest drive-in ki reputation, 800 diners ki capacity (source: thevarsity.com)."
+  },
+  {
+    "name": "Arthur Bryant's Barbeque",
+    "country": "USA",
+    "city": "Kansas City",
+    "area": "1727 Brooklyn Avenue, 18th and Vine ke qareeb",
+    "cuisine": "Kansas City barbecue",
+    "contact_type": "phone",
+    "contact": "(816) 231-1123",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Burnt Ends Sandwich (open face)",
+        "price_usd": 20.5
+      },
+      {
+        "name": "Sliced Pork Sandwich",
+        "price_usd": 13.5
+      },
+      {
+        "name": "Pulled Pork Sandwich",
+        "price_usd": 13.5
+      },
+      {
+        "name": "Turkey Sandwich",
+        "price_usd": 13.5
+      },
+      {
+        "name": "Ham Sandwich",
+        "price_usd": 13.5
+      },
+      {
+        "name": "Sausage Sandwich",
+        "price_usd": 13.5
+      },
+      {
+        "name": "Combo Sandwich",
+        "price_usd": 20.5
+      },
+      {
+        "name": "Pork Spare Ribs - Half Slab",
+        "price_usd": 18.5
+      },
+      {
+        "name": "Pork Spare Ribs - Full Slab",
+        "price_usd": 30.95
+      },
+      {
+        "name": "Brisket by the Pound (1 lb)",
+        "price_usd": 28.25
+      }
+    ],
+    "source_urls": [
+      "https://www.arthurbryantsbbq.com/menu/",
+      "https://www.arthurbryantsbbq.com/history/",
+      "https://en.wikipedia.org/wiki/Arthur_Bryant's"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "America ke sab se mashhoor barbecue restaurants mein shumar; burnt ends ki ibtida ka credit isi ko jata hai, tareekh 1908 tak jati hai (source: arthurbryantsbbq.com/history, en.wikipedia.org)."
+  },
+  {
+    "name": "Union Oyster House",
+    "country": "USA",
+    "city": "Boston",
+    "area": "41 Union Street, Freedom Trail / Faneuil Hall",
+    "cuisine": "New England seafood",
+    "contact_type": "phone",
+    "contact": "(617) 227-2750",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Mussels (Basque style)",
+        "price_usd": 19.95
+      },
+      {
+        "name": "Chilled Shrimp Cocktail",
+        "price_usd": 19.95
+      },
+      {
+        "name": "Pan Seared Lump Crab Cakes",
+        "price_usd": 25.95
+      },
+      {
+        "name": "Fried Crispy Calamari",
+        "price_usd": 22.95
+      },
+      {
+        "name": "Baked Stuffed Clams (3)",
+        "price_usd": 19.95
+      },
+      {
+        "name": "Oyster House Clam Chowder (bowl)",
+        "price_usd": 13.95
+      },
+      {
+        "name": "Freshly Shucked Oysters (half dozen)",
+        "price_usd": 22.95
+      },
+      {
+        "name": "Union Caesar",
+        "price_usd": 12.95
+      },
+      {
+        "name": "Broiled Native Scrod",
+        "price_usd": 31.95
+      },
+      {
+        "name": "Boston Cream Pie",
+        "price_usd": 11.95
+      }
+    ],
+    "source_urls": [
+      "https://unionoysterhouse.com/menus/menus_dinner.html",
+      "https://m.unionoysterhouse.com/pages/overview.html"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Official site ke mutabiq 1826 se musalsal khula America ka sab se purana restaurant in continuous service (source: unionoysterhouse.com)."
+  },
+  {
+    "name": "Bestia",
+    "country": "USA",
+    "city": "Los Angeles",
+    "area": "Arts District, 2121 E. 7th Place",
+    "cuisine": "Italian (California-Italian)",
+    "contact_type": "phone",
+    "contact": "213.514.5724",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Marinated Olives",
+        "price_usd": 9
+      },
+      {
+        "name": "Peruvian Scallop Crudo",
+        "price_usd": 28
+      },
+      {
+        "name": "Herb Caesar Salad",
+        "price_usd": 25
+      },
+      {
+        "name": "Roasted Bone Marrow",
+        "price_usd": 30
+      },
+      {
+        "name": "Margherita Pizza",
+        "price_usd": 26
+      },
+      {
+        "name": "Mushroom & Guanciale Pizza",
+        "price_usd": 30
+      },
+      {
+        "name": "Squid Ink Spaghetti",
+        "price_usd": 44
+      },
+      {
+        "name": "Cavatelli alla Norcina",
+        "price_usd": 52
+      },
+      {
+        "name": "Grilled Branzino",
+        "price_usd": 54
+      },
+      {
+        "name": "Bar au Chocolat Bittersweet Chocolate Budino Tart",
+        "price_usd": 18
+      }
+    ],
+    "source_urls": [
+      "https://bestiala.com/menu/",
+      "https://bestiala.com/contact/",
+      "https://www.opentable.ca/r/bestia-reservations-los-angeles"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "OpenTable par 4.7 rating, 9,277 reviews, OpenTable Icon 2024-2026; 2012 se packed acclaimed Arts District restaurant (source: opentable.ca)."
+  },
+  {
+    "name": "Superdawg Drive-In",
+    "country": "USA",
+    "city": "Chicago",
+    "area": "6363 N. Milwaukee Avenue, Northwest Side",
+    "cuisine": "American drive-in / hot dogs and burgers",
+    "contact_type": "phone",
+    "contact": "773-763-0660",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Superdawg",
+        "price_usd": 9.3
+      },
+      {
+        "name": "Superburger",
+        "price_usd": 10.4
+      },
+      {
+        "name": "Supercheesie",
+        "price_usd": 11.15
+      },
+      {
+        "name": "Whooperburger",
+        "price_usd": 13.05
+      },
+      {
+        "name": "Whoopercheesie",
+        "price_usd": 14.55
+      },
+      {
+        "name": "Whoopskidawg",
+        "price_usd": 12.05
+      },
+      {
+        "name": "Superchic",
+        "price_usd": 12.35
+      },
+      {
+        "name": "Superchickenmidgees",
+        "price_usd": 8.95
+      },
+      {
+        "name": "Grilled Cheese",
+        "price_usd": 8.65
+      },
+      {
+        "name": "Superfries",
+        "price_usd": 4.35
+      }
+    ],
+    "source_urls": [
+      "https://superdawg.com/menu-chicago/",
+      "https://unearththevoyage.com/everyone-in-illinois-owes-themselves-one-dinner-at-this-legendary-old-restaurant/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "1948 se chalta Chicago ka legendary drive-in; pure-beef Superdawg aur Superfries ke liye mashhoor (source: superdawg.com, unearththevoyage.com)."
+  },
+  {
+    "name": "Canlis",
+    "country": "USA",
+    "city": "Seattle",
+    "area": "Queen Anne, 2576 Aurora Ave N",
+    "cuisine": "Pacific Northwest fine dining",
+    "contact_type": "phone",
+    "contact": "(206) 283-3313",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Fried Oysters",
+        "price_usd": 22
+      },
+      {
+        "name": "Canlis Prawns",
+        "price_usd": 35
+      },
+      {
+        "name": "Steak Tartare",
+        "price_usd": 36
+      },
+      {
+        "name": "The Canlis Salad",
+        "price_usd": 20
+      },
+      {
+        "name": "French Fries",
+        "price_usd": 10
+      },
+      {
+        "name": "Twice-Baked Potato",
+        "price_usd": 12
+      },
+      {
+        "name": "Sourdough Patty Melt",
+        "price_usd": 28
+      },
+      {
+        "name": "Char-Broiled Steak Frites",
+        "price_usd": 48
+      },
+      {
+        "name": "Halibut",
+        "price_usd": 44
+      },
+      {
+        "name": "Ice Cream Sundae",
+        "price_usd": 18
+      }
+    ],
+    "source_urls": [
+      "https://canlis.com/uploads/barmenu.pdf",
+      "https://canlis.com/reservations",
+      "https://canlis.com/menu/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "1950 se family-owned Seattle fine-dining institution; official site ke mutabiq Queen Anne ki mashhoor manzil, lounge menu mein 75 saal ke classics (source: canlis.com)."
+  },
+  {
+    "name": "Schmidt's Sausage Haus",
+    "country": "USA",
+    "city": "Columbus",
+    "area": "German Village, 240 E. Kossuth St",
+    "cuisine": "German",
+    "contact_type": "phone",
+    "contact": "614-444-6808",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Sauerkraut Bratwurst Balls",
+        "price_usd": 10
+      },
+      {
+        "name": "Schmidt's Pretzel Nuggets",
+        "price_usd": 10
+      },
+      {
+        "name": "Curry Wurst",
+        "price_usd": 10
+      },
+      {
+        "name": "Old World Sausage Sampler",
+        "price_usd": 18
+      },
+      {
+        "name": "Bahama Mama Sandwich",
+        "price_usd": 12
+      },
+      {
+        "name": "Bahama Mama Platter",
+        "price_usd": 16
+      },
+      {
+        "name": "Bratwurst Platter",
+        "price_usd": 16
+      },
+      {
+        "name": "Chicken Schnitzel",
+        "price_usd": 18
+      },
+      {
+        "name": "Bavarian Cabbage Rolls",
+        "price_usd": 22
+      },
+      {
+        "name": "Jumbo Vanilla Cream Puff",
+        "price_usd": 8
+      }
+    ],
+    "source_urls": [
+      "https://schmidthaus.com/schmidt-sausage-menu"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Official site ke mutabiq 1886 se family-owned legendary German restaurant; Bahama Mama ko Official Food of Columbus ka award mila (source: schmidthaus.com)."
+  },
+  {
+    "name": "Anchor Bar",
+    "country": "USA",
+    "city": "Buffalo",
+    "area": "1047 Main Street",
+    "cuisine": "Buffalo wings / American bar food",
+    "contact_type": "phone",
+    "contact": "716-886-8920",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [
+      {
+        "name": "Traditional Single Wings",
+        "price_usd": 16.99
+      },
+      {
+        "name": "Traditional Double Wings",
+        "price_usd": 30.99
+      },
+      {
+        "name": "Traditional Bucket Wings",
+        "price_usd": 69.99
+      },
+      {
+        "name": "Boneless Single Wings",
+        "price_usd": 14.99
+      },
+      {
+        "name": "Boneless Double Wings",
+        "price_usd": 27.99
+      },
+      {
+        "name": "Boneless Bucket Wings",
+        "price_usd": 59.99
+      },
+      {
+        "name": "Mozzarella Stix",
+        "price_usd": 11.49
+      },
+      {
+        "name": "Pizza Logs",
+        "price_usd": 11.99
+      },
+      {
+        "name": "Beef On Weck",
+        "price_usd": 13.99
+      },
+      {
+        "name": "Wings & Weck - Buffalo's Best!",
+        "price_usd": 20.99
+      }
+    ],
+    "source_urls": [
+      "https://anchorbar.com/history/",
+      "https://anchorbar.com/",
+      "https://anchorbar.orderexperience.net/6462733681a1cf38c80e438f/menu/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Original Buffalo Wing ka ghar; official history ke mutabiq 4 March 1964 ki raat yahin Buffalo Wings menu par aaye (source: anchorbar.com/history). Partial is liye ke Buffalo location ke menu prices anchorbar.com par nahi mile, sirf branded online-ordering page par mile."
+  },
+  {
+    "name": "Pizzeria Bianco",
+    "country": "USA",
+    "city": "Phoenix",
+    "area": "Heritage Square, Downtown Phoenix, 623 E. Adams St",
+    "cuisine": "Wood-fired pizza",
+    "contact_type": "phone",
+    "contact": "(602) 258-8300",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [],
+    "source_urls": [
+      "https://www.pizzeriabianco.com/pizzeria-bianco-heritage-square",
+      "https://en.wikipedia.org/wiki/Pizzeria_Bianco"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Bon Appetit, Vogue waghera ne America ki best pizza kaha; Chris Bianco James Beard Best Chef Southwest 2003 aur Outstanding Restaurateur 2022 (source: en.wikipedia.org, official site). Partial: official page par menu prices nahi mile, is liye menu khali rakha."
+  },
+  {
+    "name": "Commander's Palace",
+    "country": "USA",
+    "city": "New Orleans",
+    "area": "Garden District, 1403 Washington Ave",
+    "cuisine": "Haute Creole",
+    "contact_type": "phone",
+    "contact": "+1 (504) 899-8221",
+    "halal": null,
+    "halal_note": "Official website par halal ka zikr nahi mila.",
+    "menu": [],
+    "source_urls": [
+      "https://www.commanderspalace.com/menus",
+      "https://www.commanderspalace.com/about",
+      "http://www.commandersPalace.com/contact"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "New Orleans ka mashhoor Haute Creole landmark, Garden District mein; official press ke mutabiq Tops of the Town mein #1 Fine Dining / #1 Creole (source: commanderspalace.com). Partial: official menus page par prices nahi mile, is liye menu khali rakha."
+  }
+]
