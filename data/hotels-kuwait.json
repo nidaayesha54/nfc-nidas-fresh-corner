@@ -1,0 +1,593 @@
+[
+  {
+    "name": "Burger King Kuwait",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "area": "Multiple locations nationwide",
+    "cuisine": "Burgers / fast food",
+    "contact_type": "website",
+    "contact": "https://www.bk.com.kw/menu/e8153c96-8eff-4e8e-b026-33c3106a7412",
+    "menu": [
+      {
+        "item": "Spicy Whopper Meal",
+        "price": 2.45,
+        "currency": "KWD"
+      },
+      {
+        "item": "Whopper Burger Meal",
+        "price": 2.45,
+        "currency": "KWD"
+      },
+      {
+        "item": "Steakhouse Beef Burger Meal",
+        "price": 2.7,
+        "currency": "KWD"
+      },
+      {
+        "item": "Mushroom 'N' Swiss XXL Burger Meal",
+        "price": 2.85,
+        "currency": "KWD"
+      },
+      {
+        "item": "Big King Beef XL Burger Meal",
+        "price": 2.85,
+        "currency": "KWD"
+      },
+      {
+        "item": "Double Whopper Burger Meal",
+        "price": 2.85,
+        "currency": "KWD"
+      },
+      {
+        "item": "Whopper Jr Burger Meal",
+        "price": 2.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Triple Whopper Burger Meal",
+        "price": 3.35,
+        "currency": "KWD"
+      }
+    ],
+    "halal": null,
+    "sources": [
+      "https://www.bk.com.kw/menu/e8153c96-8eff-4e8e-b026-33c3106a7412"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Official online ordering site for Kuwait; nationwide chain, menu page par kisi ek branch ka area nahi diya gaya. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Subway Kuwait",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "area": "Multiple locations nationwide",
+    "cuisine": "Sandwiches",
+    "contact_type": "website",
+    "contact": "https://www.subway.com.kw/menu/mc-sub-sandwiches",
+    "menu": [
+      {
+        "item": "Meatballs Sub",
+        "price": 1.65,
+        "currency": "KWD"
+      },
+      {
+        "item": "Classic Chicken Bites Sub",
+        "price": 1.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Halloumi Sub",
+        "price": 1.45,
+        "currency": "KWD"
+      },
+      {
+        "item": "Rotisserie Chicken Sub",
+        "price": 1.6,
+        "currency": "KWD"
+      },
+      {
+        "item": "Oven Roasted Chicken Sub",
+        "price": 1.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Steak and Cheese Sub",
+        "price": 1.6,
+        "currency": "KWD"
+      },
+      {
+        "item": "Turkey Breast Sub",
+        "price": 1.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Veggie Delight Sub",
+        "price": 1.2,
+        "currency": "KWD"
+      }
+    ],
+    "halal": null,
+    "sources": [
+      "https://www.subway.com.kw/menu/mc-sub-sandwiches"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Official online ordering site for Kuwait; nationwide chain, menu page par kisi ek branch ka area nahi diya gaya. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Dai Forni (Four Seasons Hotel Kuwait at Burj Alshaya)",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "area": "Al Mirqab",
+    "cuisine": "Italian",
+    "contact_type": "phone",
+    "contact": "+96522006200",
+    "menu": [
+      {
+        "item": "Our Caesar Salad",
+        "price": 9.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Avocado Ritz",
+        "price": 7.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Pizza Della Nonna",
+        "price": 9.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Margherita Pizza",
+        "price": 8.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Diavola Pizza",
+        "price": 9.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Traditional Lasagna",
+        "price": 12.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Dai Forni Wagyu Burger",
+        "price": 14.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Dai Forni Tiramisu",
+        "price": 7.0,
+        "currency": "KWD"
+      }
+    ],
+    "halal": null,
+    "sources": [
+      "https://www.fourseasons.com/kuwait/dining/restaurants/dai-forni/?seo=google_local_kuw4_emea",
+      "https://www.fourseasons.com/kuwait/dining/menus/dai-forni-dinner/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Phone aur dinner menu prices official Four Seasons pages se; menu par likha hai prices Kuwaiti Dinar mein hain. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Ava (Waldorf Astoria Kuwait)",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "area": "Al Rai / The Avenues",
+    "cuisine": "Mediterranean",
+    "contact_type": "phone",
+    "contact": "+96524774444",
+    "menu": [
+      {
+        "item": "Cold Mix Mezzeh Platter",
+        "price": 9.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Hummus Triology",
+        "price": 8.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Mutabbal",
+        "price": 3.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Ezogelin Soup",
+        "price": 4.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Penne Alfredo",
+        "price": 7.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Adana Kebab",
+        "price": 8.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Chicken Shish",
+        "price": 6.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Lamb Shish",
+        "price": 12.0,
+        "currency": "KWD"
+      }
+    ],
+    "halal": null,
+    "sources": [
+      "https://www.hilton.com/en/hotels/kwiwawa-waldorf-astoria-kuwait/dining/ava/",
+      "https://www.hilton.com/en-gb/hotels/kwiwawa-waldorf-astoria-kuwait/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Menu prices official Hilton Ava page se; phone Waldorf Astoria Kuwait ka official Hilton number hai (restaurant ka alag number official page par nahi mila). Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Tabliah Restaurant",
+    "country": "Kuwait",
+    "city": "Salmiya",
+    "area": "Arjan Square, Salim Al-Mubarak Street",
+    "cuisine": "Egyptian",
+    "contact_type": "website",
+    "contact": "https://tabliahkw.com/en",
+    "menu": [
+      {
+        "item": "Chicken Pane",
+        "price": 2.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Bachamel Pasta",
+        "price": 2.25,
+        "currency": "KWD"
+      },
+      {
+        "item": "Golash with Meat",
+        "price": 2.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Alex Liver",
+        "price": 2.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Soujuk Baladi",
+        "price": 2.75,
+        "currency": "KWD"
+      },
+      {
+        "item": "Molokhia",
+        "price": 1.45,
+        "currency": "KWD"
+      },
+      {
+        "item": "Mix Grill",
+        "price": 3.8,
+        "currency": "KWD"
+      },
+      {
+        "item": "Kofta",
+        "price": 3.0,
+        "currency": "KWD"
+      }
+    ],
+    "halal": null,
+    "sources": [
+      "https://tabliahkw.com/en"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Menu prices official website se; official site se phone extract nahi hua is liye contact website hai, aur area official site par confirm nahi hua. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Cocoanut",
+    "country": "Kuwait",
+    "city": "Salmiya",
+    "area": "Boulevard",
+    "cuisine": "Cafe / breakfast / international",
+    "contact_type": "phone",
+    "contact": "+96555978988",
+    "menu": [
+      {
+        "item": "Royal Breakfast",
+        "price": 11.95,
+        "currency": "KWD"
+      },
+      {
+        "item": "Cheese Omelette",
+        "price": 2.75,
+        "currency": "KWD"
+      },
+      {
+        "item": "Chicken Caesar Salad",
+        "price": 3.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Mushroom Soup",
+        "price": 2.45,
+        "currency": "KWD"
+      },
+      {
+        "item": "Classic Beef Burger",
+        "price": 3.15,
+        "currency": "KWD"
+      },
+      {
+        "item": "Chicken Alfredo Pasta",
+        "price": 3.95,
+        "currency": "KWD"
+      },
+      {
+        "item": "Margarita Pizza",
+        "price": 3.75,
+        "currency": "KWD"
+      },
+      {
+        "item": "Chicken Biryani",
+        "price": 3.5,
+        "currency": "KWD"
+      }
+    ],
+    "halal": null,
+    "sources": [
+      "https://cocoanut.ordable.com/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Phone aur menu prices restaurant ki official ordering page se; area official page par confirm nahi hua. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Mais Alghanim / Mais2Go",
+    "country": "Kuwait",
+    "city": "Mahboula",
+    "area": "Spoons Complex",
+    "cuisine": "Lebanese",
+    "contact_type": "phone",
+    "contact": "+9651821155",
+    "menu": [
+      {
+        "item": "Kibbeh Bil Laban Meal (Crazy Lunch Deal)",
+        "price": 3.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Chicken Biryani Meal (Crazy Lunch Deal)",
+        "price": 3.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Lebanese Shish Taouk Meal (Crazy Lunch Deal)",
+        "price": 3.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Chicken Al Deira Meal (Crazy Lunch Deal)",
+        "price": 3.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Kabbab Rice Bowl Meal (Crazy Lunch Deal)",
+        "price": 3.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Shish Taouk Meal (Crazy Lunch Deal)",
+        "price": 3.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Shrimp Hamees Rice Bowl Meal (Crazy Lunch Deal)",
+        "price": 3.5,
+        "currency": "KWD"
+      }
+    ],
+    "halal": null,
+    "sources": [
+      "https://www.instagram.com/p/DgCPWv_jXkR/",
+      "https://www.maisalghanim.com/contact-us/",
+      "https://www.bfc.com.kw/mais-alghanim/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Prices official Instagram @mais2go ki Crazy Lunch Deals post se hain (Sunday-Thursday 12-6pm deal, regular menu prices nahi); phone usi post se, Mahboula branch parent company Barakat Foods ki official site par listed hai. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "The Cheesecake Factory",
+    "country": "Kuwait",
+    "city": "Al Rai",
+    "area": "Grand Avenue - The Avenues, Ground Floor",
+    "cuisine": "American",
+    "contact_type": "phone",
+    "contact": "+96522283067",
+    "menu": [
+      {
+        "item": "Old Fashioned Burger",
+        "price": 4.9,
+        "currency": "KWD"
+      },
+      {
+        "item": "Classic Burger",
+        "price": 5.7,
+        "currency": "KWD"
+      },
+      {
+        "item": "Double Smash Cheeseburger",
+        "price": 4.9,
+        "currency": "KWD"
+      },
+      {
+        "item": "Bistro Burger",
+        "price": 5.1,
+        "currency": "KWD"
+      },
+      {
+        "item": "Bacon-Bacon Cheeseburger",
+        "price": 5.4,
+        "currency": "KWD"
+      },
+      {
+        "item": "Veggie Burger Melt",
+        "price": 4.7,
+        "currency": "KWD"
+      },
+      {
+        "item": "Spicy Crispy Chicken Sandwich",
+        "price": 5.2,
+        "currency": "KWD"
+      },
+      {
+        "item": "The Club Sandwich",
+        "price": 6.1,
+        "currency": "KWD"
+      }
+    ],
+    "halal": null,
+    "sources": [
+      "https://thecheesecakefactoryme.com/kw/en/list/glamburgers-sandwiches",
+      "https://locations.alshaya.com/the-cheesecake-factory/kw/al-rai/grand-avenue-the-avenues-ground-floor"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Menu prices official Cheesecake Factory Middle East Kuwait site se; phone aur address operator Alshaya ki official locations site se. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Sushi Restaurant (Courtyard by Marriott Kuwait City)",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "area": "Dasman, Al Shuhada Street",
+    "cuisine": "Japanese",
+    "contact_type": "phone",
+    "contact": "+96522997000",
+    "menu": [
+      {
+        "item": "Edamame",
+        "price": 2.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Rock Shrimps",
+        "price": 4.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Miso Soup",
+        "price": 2.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Salmon Sashimi",
+        "price": 4.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Tuna Sashimi",
+        "price": 4.0,
+        "currency": "KWD"
+      },
+      {
+        "item": "Seafood Yaki Udon",
+        "price": 6.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Chicken Katsu-don",
+        "price": 6.5,
+        "currency": "KWD"
+      },
+      {
+        "item": "Beef Yakiniku",
+        "price": 10.0,
+        "currency": "KWD"
+      }
+    ],
+    "halal": null,
+    "sources": [
+      "https://www.morecravings.com/en/kuwait-city/venues/sushi-restaurant/menu/558",
+      "https://www.marriott.com/en-us/hotels/kwicy-courtyard-kuwait-city/dining/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Menu prices Marriott ke official More Cravings menu se (prices Kuwaiti Dinar mein likhe hain); phone official Marriott dining page se. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Pizza Hut Kuwait",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "area": "Multiple locations nationwide",
+    "cuisine": "Pizza",
+    "contact_type": "website",
+    "contact": "https://www.kuwait.pizzahut.me/menu/Pizza",
+    "menu": [],
+    "halal": null,
+    "sources": [
+      "https://www.kuwait.pizzahut.me/menu/Pizza"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Official menu page par items hain lekin prices publish nahi; third-party delivery prices official nahi is liye menu khali rakha. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "KFC Kuwait",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "area": "Multiple locations nationwide",
+    "cuisine": "Fried chicken",
+    "contact_type": "website",
+    "contact": "https://kuwait.kfc.me/",
+    "menu": [],
+    "halal": null,
+    "sources": [
+      "https://kuwait.kfc.me/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Official ordering site hai lekin menu prices wahan se verify/extract nahi ho sakin; third-party prices use nahi kiye, menu khali rakha. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Hardee's Kuwait",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "area": "Multiple locations nationwide",
+    "cuisine": "Burgers / fast food",
+    "contact_type": "phone",
+    "contact": "+9651888333",
+    "menu": [],
+    "halal": null,
+    "sources": [
+      "https://www.hardees.com.kw"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Phone official app listing se; official website fetch fail hua aur official menu prices verify nahi huay, menu khali rakha. Halal official source par likha nahi mila, is liye halal=null."
+  },
+  {
+    "name": "Sakura Japanese Restaurant (Holiday Inn Kuwait Salmiya)",
+    "country": "Kuwait",
+    "city": "Salmiya",
+    "area": "Hamad Al Mubarak Street",
+    "cuisine": "Japanese",
+    "contact_type": "phone",
+    "contact": "+96525760000",
+    "menu": [],
+    "halal": null,
+    "sources": [
+      "https://www.ihg.com/holidayinn/hotels/us/en/kuwait/kwime/hoteldetail/dining"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Official IHG page par restaurant aur hotel phone (ext. 5777) hai lekin menu prices nahi; prices sirf third-party sites par mile is liye menu khali rakha. Halal official source par likha nahi mila, is liye halal=null."
+  }
+]
