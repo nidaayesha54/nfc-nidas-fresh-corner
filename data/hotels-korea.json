@@ -1,0 +1,816 @@
+[
+  {
+    "name": "BUSANJIB KBBQ",
+    "city": "Seoul",
+    "area": "Myeongdong, Jung-gu (1-2F, 11-8 Myeongdong 8-gil)",
+    "cuisine": "Korean BBQ (charcoal, Hanwoo/Wagyu beef)",
+    "halal": true,
+    "contact_type": "whatsapp",
+    "contact_value": "+82 10-4199-3417",
+    "menu": [],
+    "sources": [
+      "https://busanjib.kr/en/restaurants/kbbq/",
+      "https://busanjib.kr/en/visit/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Official site: KMF Halal certified, certificate KMFHC26-659 valid 2026-04-15 to 2027-04-14. WhatsApp reservations official. Menu item prices NOT listed individually on official page (only ranges: meals 11,000-19,000 KRW, charcoal BBQ 36,000-78,000 KRW, min 2 servings) so menu empty, menu_verified false."
+  },
+  {
+    "name": "BUSANJIB HONGDAE",
+    "city": "Seoul",
+    "area": "Hongdae, Mapo-gu (2F, 100-6 Eoulmadang-ro)",
+    "cuisine": "Korean dining & BBQ",
+    "halal": true,
+    "contact_type": "whatsapp",
+    "contact_value": "+82 10-4199-3417",
+    "menu": [
+      {
+        "item": "Beef short plate (150g)",
+        "price_krw": 13000
+      },
+      {
+        "item": "Marinated chicken (250g)",
+        "price_krw": 14000
+      },
+      {
+        "item": "LA galbi (280g)",
+        "price_krw": 25000
+      },
+      {
+        "item": "Lamb ribs (240g)",
+        "price_krw": 25000
+      }
+    ],
+    "sources": [
+      "https://busanjib.kr/en/restaurants/hongdae/",
+      "https://busanjib.kr/en/visit/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Official site: same KMF halal-certified ingredients/standards as Myeongdong certified branch, no alcohol, prayer/wudu. Phone also +82-70-4416-0278 on official page. Only 4 named item prices on official page (menu dated 2026-12-11; meals/street food 12,000-14,000, premium Wagyu/Hanwoo 39,000-78,000/150g ranges) - fewer than 6 items, hence partial."
+  },
+  {
+    "name": "Kervan Cafe",
+    "city": "Seoul",
+    "area": "Itaewon, Yongsan-gu (17 Usadan-ro 10-gil, near Seoul Central Mosque)",
+    "cuisine": "Turkish cafe/brunch",
+    "halal": true,
+    "contact_type": "phone",
+    "contact_value": "02-795-1997",
+    "menu": [
+      {
+        "item": "Gozleme",
+        "price_krw": 14900
+      },
+      {
+        "item": "Menemen",
+        "price_krw": 19900
+      },
+      {
+        "item": "Turkish Breakfast with Muhlama",
+        "price_krw": 24900
+      },
+      {
+        "item": "Kaymak Kadayif",
+        "price_krw": 8900
+      },
+      {
+        "item": "Kaymak set (1 person)",
+        "price_krw": 10900
+      },
+      {
+        "item": "Baklava (1 piece)",
+        "price_krw": 2500
+      },
+      {
+        "item": "Lokum (100 g)",
+        "price_krw": 6000
+      },
+      {
+        "item": "Dubai chocolate",
+        "price_krw": 5000
+      },
+      {
+        "item": "Turkish cookie (1 piece)",
+        "price_krw": 1000
+      },
+      {
+        "item": "Kunefe",
+        "price_krw": 14900
+      }
+    ],
+    "sources": [
+      "https://kervangroup.kr/en/cafe/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Official Kervan Group site states 'Kervan Cafe - 100% halal'. English page. No WhatsApp/Kakao published; phone + Naver reservation 11:00-16:00."
+  },
+  {
+    "name": "EID Halal Korean Food",
+    "city": "Seoul",
+    "area": "Itaewon, Yongsan-gu (Usadan-ro 10-gil, near Seoul Central Mosque; address variants 15 / 67 in sources)",
+    "cuisine": "Korean (bibimbap, bulgogi, samgyetang, fried chicken)",
+    "halal": true,
+    "contact_type": "website",
+    "contact_value": "https://www.instagram.com/eid.halal.korea/",
+    "menu": [],
+    "sources": [
+      "https://www.instagram.com/eid.halal.korea/",
+      "https://english.visitseoul.net/itaewon/Eid-en/ENP018263"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "No official website found; official Instagram only. Halal in official Instagram name/handle and Visit Seoul (Seoul Tourism) lists KMF-recognised halal, phone +82-507-1404-8219 / +82-70-8899-8210 in listings (conflicting), signature bulgogi 15,000 / fried chicken 16,000 on Visit Seoul - NOT restaurant-official menu, so menu empty, menu_verified false. Confirm phone/address before outreach."
+  },
+  {
+    "name": "Jibbap Kim Seonsaeng (Jipbab Gim Seonsaeng)",
+    "city": "Seoul",
+    "area": "Itaewon/Noksapyeong, Yongsan-gu (3 Noksapyeong-daero 32-gil)",
+    "cuisine": "Korean home cooking (hansang set meals)",
+    "halal": true,
+    "contact_type": "website",
+    "contact_value": "https://www.instagram.com/halalfoodkorea_official/",
+    "menu": [],
+    "sources": [
+      "https://www.instagram.com/halalfoodkorea_official/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "No official website; official Instagram describes halal Korean meal (reported/quoted in guides). Menu prices found only in third-party guides (bulgogi hansang etc.), not verified on official page, so menu empty, menu_verified false. Phone in guides +82 2-792-3731 not official-verified."
+  },
+  {
+    "name": "Bombay Grill",
+    "city": "Seoul",
+    "area": "Itaewon, Yongsan-gu (11 Usadan-ro 10-gil)",
+    "cuisine": "Indian/Pakistani",
+    "halal": true,
+    "contact_type": "website",
+    "contact_value": "http://bombaygrill.co.kr/",
+    "menu": [],
+    "sources": [
+      "http://bombaygrill.co.kr/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Official website carries Halal logo image and English Indian/Pakistani description. Homepage opened had no menu prices and no phone/WhatsApp/Kakao, so menu empty, menu_verified false."
+  },
+  {
+    "name": "Hanwoodaum Hongdae Main Branch",
+    "city": "Seoul",
+    "area": "Hongdae/Seogyo-dong, Mapo-gu (34 Yanghwa-ro 16-gil, 2F-3F)",
+    "cuisine": "Premium Hanwoo Korean BBQ",
+    "halal": false,
+    "contact_type": "whatsapp",
+    "contact_value": "+82-10-2556-5144",
+    "menu": [
+      {
+        "item": "Signature Set (600g)",
+        "price_krw": 248000
+      },
+      {
+        "item": "Hanwoodaum Set (500g)",
+        "price_krw": 198000
+      },
+      {
+        "item": "Premium Assortment (400g)",
+        "price_krw": 179000
+      },
+      {
+        "item": "Snowflake Sirloin (100g)",
+        "price_krw": 43000
+      },
+      {
+        "item": "Hanwoo Outside Skirt (100g)",
+        "price_krw": 46000
+      },
+      {
+        "item": "Hanwoo Boneless Short Rib (100g)",
+        "price_krw": 38000
+      },
+      {
+        "item": "Truffle Short Rib Pot Rice",
+        "price_krw": 29000
+      },
+      {
+        "item": "Perilla Oil & Water Parsley Bibimbap",
+        "price_krw": 15000
+      },
+      {
+        "item": "Hanwoo Beef Bone Broth Naengmyeon",
+        "price_krw": 10000
+      },
+      {
+        "item": "Korean Beef Soybean Paste Stew",
+        "price_krw": 9000
+      }
+    ],
+    "sources": [
+      "https://www.koreanbbqhongdae.com/en"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Official English site; menus Korean/English/Japanese/Chinese. Same number works as KakaoTalk contact; also Instagram @hanwoodaum_official, LINE/WhatsApp/WeChat ID hanwoodaum_hongdae per official FAQ. No halal claim (wine/spirits served) - halal false."
+  },
+  {
+    "name": "Gosire Myeongdong",
+    "city": "Seoul",
+    "area": "Myeongdong, Jung-gu (21 Myeongdong 9-gil, 1F)",
+    "cuisine": "Korean charcoal BBQ (Hanwoo beef, pork)",
+    "halal": false,
+    "contact_type": "phone",
+    "contact_value": "+82-2-3789-1357",
+    "menu": [
+      {
+        "item": "Hanwoo Ribeye (Kkot-deungsim)",
+        "price_krw": 57000
+      },
+      {
+        "item": "Chuck Flap (Salchi-sal)",
+        "price_krw": 57000
+      },
+      {
+        "item": "Marinated Beef Rib (Yangnyeom Galbi)",
+        "price_krw": 35000
+      },
+      {
+        "item": "Fresh Pork Belly (Samgyeopsal)",
+        "price_krw": 18000
+      },
+      {
+        "item": "House-marinated Pork Rib (Dwaeji Galbi)",
+        "price_krw": 20000
+      },
+      {
+        "item": "Soy-marinated Raw Crab (Ganjang Gejang)",
+        "price_krw": 55000
+      },
+      {
+        "item": "Beef Rib Soup (Galbi-tang)",
+        "price_krw": 16000
+      },
+      {
+        "item": "Ginseng Chicken Soup (Samgye-tang)",
+        "price_krw": 18000
+      },
+      {
+        "item": "Hot Stone Bibimbap (Dolsot Bibimbap)",
+        "price_krw": 13000
+      },
+      {
+        "item": "Cold Noodles in Broth (Mul Naengmyeon)",
+        "price_krw": 13000
+      }
+    ],
+    "sources": [
+      "https://www.myeongdongkoreanbbq.kr/en/menu",
+      "https://www.myeongdongkoreanbbq.kr/en/faq"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Official English menu (also Japanese/Chinese per FAQ); Instagram @myeongdong_gosire and Naver booking per official FAQ. No halal claim - halal false."
+  },
+  {
+    "name": "MUSOE Kimchi Samgyeop Myeongdong",
+    "city": "Seoul",
+    "area": "Myeongdong, Jung-gu (7 Myeongdong 8ga-gil, 2F)",
+    "cuisine": "Korean BBQ (pork belly with kimchi)",
+    "halal": false,
+    "contact_type": "phone",
+    "contact_value": "0507-1332-3780",
+    "menu": [
+      {
+        "item": "Grilled pork belly with kimchi (150g)",
+        "price_krw": 16000
+      },
+      {
+        "item": "Pork belly with minari (150g)",
+        "price_krw": 18000
+      },
+      {
+        "item": "Grilled Hanwoo sirloin (150g)",
+        "price_krw": 48000
+      },
+      {
+        "item": "Grilled pork collar with kimchi (150g)",
+        "price_krw": 16000
+      },
+      {
+        "item": "Kimchi and fish cake hot pot",
+        "price_krw": 10000
+      },
+      {
+        "item": "Fried rice with radish kimchi and minari",
+        "price_krw": 3000
+      },
+      {
+        "item": "Seafood and scallion pancake",
+        "price_krw": 15000
+      },
+      {
+        "item": "Kimchi pancake",
+        "price_krw": 13000
+      },
+      {
+        "item": "Japchae glass noodles",
+        "price_krw": 10000
+      },
+      {
+        "item": "Clay-pot soybean paste stew",
+        "price_krw": 6000
+      }
+    ],
+    "sources": [
+      "https://myeongdongbbqrestaurant.com/en/menu",
+      "https://myeongdongbbqrestaurant.com/en/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Official English site/menu. Pork-focused, no halal claim - halal false."
+  },
+  {
+    "name": "Myeongdong Korean BBQ Mongvely (Main Branch)",
+    "city": "Seoul",
+    "area": "Myeongdong, Jung-gu (3F, Myeongdong 8na-gil 9)",
+    "cuisine": "All-you-can-eat Korean BBQ (beef+pork)",
+    "halal": false,
+    "contact_type": "phone",
+    "contact_value": "+82-2-318-2688",
+    "menu": [
+      {
+        "item": "Basic Set 1 (all-you-can-eat beef+pork, per person)",
+        "price_krw": 31700
+      },
+      {
+        "item": "Basic Set 2 (beef+pork+beef intestines, per person)",
+        "price_krw": 34700
+      },
+      {
+        "item": "Course 1 (beef+pork+unlimited stew/noodles/rice/ramen/drinks)",
+        "price_krw": 39700
+      },
+      {
+        "item": "Course 2 (Course 1 + beef intestines)",
+        "price_krw": 42700
+      }
+    ],
+    "sources": [
+      "https://www.myeongdongkoreanbbqmongvely.com/menu-beef-all-you-can-eat-mongvely",
+      "https://www.myeongdongkoreanbbqmongvely.com/frequently-asked-questions"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Official English site. Only 4 priced sets published (cuts listed without individual prices), fewer than 6 menu items, hence partial. Official FAQ: not halal-certified - halal false. Reservations groups 6+ via Instagram DM/email per official site."
+  },
+  {
+    "area": "BIFC",
+    "city": "Busan",
+    "contact_type": "website",
+    "contact_value": "https://www.bombaybrau.com/bifc-busan/",
+    "cuisine": "Indian",
+    "halal": true,
+    "menu": [],
+    "menu_verified": false,
+    "name": "Bombay Brau (BIFC Busan)",
+    "notes": "Official website title/text states 'Vegan & Halal Food Restaurant in Busan' and 'Halal options that adhere to strict quality and preparation standards'; dishes named on official page include Chicken Tikka Masala, Paneer Butter Masala, Vegetable Korma and Chana Masala, but no prices published on the official page, so menu prices not recorded (menu_verified=false). No official WhatsApp/KakaoTalk/phone found on the official BIFC page. Note: chain also brews/serves beer per its own site, so confirm halal scope with restaurant before onboarding.",
+    "sources": [
+      "https://www.bombaybrau.com/bifc-busan/"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Namsan-dong, Geumjeong-gu",
+    "city": "Busan",
+    "contact_type": "phone",
+    "contact_value": "+82-51-515-5981",
+    "cuisine": "Turkish",
+    "halal": true,
+    "menu": [],
+    "menu_verified": false,
+    "name": "Cappadocia Turkish Kebap House",
+    "notes": "Visit Busan (official Busan tourism portal) describes it as a Turkish restaurant in Namsan-dong serving 'reliable food made with halal ingredients', address 123-9 Geumdan-ro, Geumjeong-gu, phone +82-51-515-5981, signature kebab/lamb. Its listed website capa5981.modoo.at is dead (Naver modoo service ended 2025-06-26, checked 2026-12-13), and no official menu prices were found, so menu_verified=false. No official WhatsApp/KakaoTalk found.",
+    "sources": [
+      "https://www.visitbusan.net/en/index.do?menuCd=DOM_000000302003001000&uc_seq=2203&lang_cd=en"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Busan (exact neighborhood not verified from official source)",
+    "city": "Busan",
+    "contact_type": "website",
+    "contact_value": "https://www.instagram.com/reel/DUe58fEkScu/",
+    "cuisine": "Uzbek / Central Asian",
+    "halal": true,
+    "menu": [],
+    "menu_verified": false,
+    "name": "Samarkand (Busan Samarkand Halal)",
+    "notes": "Official Instagram account @busan_samarkand_halal; its bio identifies it as a halal-certified Uzbek eatery in Busan, and official video shows Uzbek plov, grilled lamb chops and skewers. No menu prices, phone, WhatsApp or KakaoTalk published in the official source checked, so menu_verified=false and exact area/address still needs verification from the restaurant before onboarding.",
+    "sources": [
+      "https://www.instagram.com/reel/DUe58fEkScu/"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Gaya-dong, Busanjin-gu",
+    "city": "Busan",
+    "contact_type": "phone",
+    "contact_value": "+82-51-891-9777",
+    "cuisine": "Korean BBQ (Hanwoo beef)",
+    "halal": false,
+    "menu": [
+      {
+        "item": "Hanwoo Chadol (Brisket) 100g",
+        "price_krw": 18000
+      },
+      {
+        "item": "Hanwoo Assorted Cuts 100g",
+        "price_krw": 22000
+      },
+      {
+        "item": "Hanwoo Ribeye 100g",
+        "price_krw": 24000
+      },
+      {
+        "item": "Hanwoo Galbisal (Boneless Rib) 100g",
+        "price_krw": 24000
+      },
+      {
+        "item": "Hanwoo Yukhoe (Beef Tartare) 200g",
+        "price_krw": 25000
+      },
+      {
+        "item": "Chadol Doenjang-jjigae with bibimbap",
+        "price_krw": 10000
+      },
+      {
+        "item": "Yukhoe Bibimbap with doenjang-jjigae",
+        "price_krw": 15000
+      },
+      {
+        "item": "Mul / Bibim Makguksu (Cold Buckwheat Noodles)",
+        "price_krw": 7000
+      },
+      {
+        "item": "Hanwoo Beef Gukbap (Soup & Rice)",
+        "price_krw": 7000
+      },
+      {
+        "item": "Nurungji-tang (Scorched Rice Soup)",
+        "price_krw": 5000
+      }
+    ],
+    "menu_verified": true,
+    "name": "HANWOO GOJIP Busan Gaya Main Branch",
+    "notes": "Official English menu page (based on in-store menu board, September 2026) with prices; address 134 Eomgwang-ro, Busanjin-gu, Busan; phone +82-51-891-9777; Instagram @hanwoogo.zip linked from official site. Beef prices per 100g. No halal claim on official site; alcohol served. No WhatsApp/KakaoTalk published.",
+    "sources": [
+      "https://hanwoogojip.com/en/menu"
+    ],
+    "status": "verified",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Haeundae-gu (Paradise Hotel Busan B1)",
+    "city": "Busan",
+    "contact_type": "phone",
+    "contact_value": "051-741-2340",
+    "cuisine": "Korean beef (Hanwoo) steakhouse / tasting menu",
+    "halal": false,
+    "menu": [
+      {
+        "item": "Lunch Premium Hanwoo Tasting Menu (Room)",
+        "price_krw": 220000
+      },
+      {
+        "item": "Dinner Premium Hanwoo Tasting Menu (Room)",
+        "price_krw": 320000
+      }
+    ],
+    "menu_verified": false,
+    "name": "Busan Born and Bred The Steak House",
+    "notes": "Prices/phone from the restaurant's own CatchTable reservation listing and notice (last menu update Sep 13, 2026): tasting menus only, a-la-carte shown as a range (KRW 30,000-440,000) without item prices, so full 6-10 item menu not verified (menu_verified=false). Reservation email busanbandb5005@gmail.com also published there. No halal claim; no WhatsApp/KakaoTalk published.",
+    "sources": [
+      "https://www.catchtable.net/shop/bandb_busan/menus?cat=0&from=share",
+      "https://www.catchtable.net/shop/bandb_busan/news?noticeSeq=58524"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Jung-dong, Haeundae-gu",
+    "city": "Busan",
+    "contact_type": "phone",
+    "contact_value": "+82-51-742-3600",
+    "cuisine": "Korean seafood (pufferfish soup / bokguk)",
+    "halal": false,
+    "menu": [],
+    "menu_verified": false,
+    "name": "Geumsubokguk Haeundae Main Branch",
+    "notes": "VisitKorea (official Korea Tourism Organization) listing: Michelin Selected, established 1970, four types of pufferfish for bokguk, address 23 Jungdong 1-ro 43beon-gil, Haeundae-gu, phone +82-51-742-3600, 1F open 24h. No menu prices on the official listing and the restaurant's former website domain (ksbog.com) no longer belongs to it (checked 2026-12-13), so menu_verified=false. No halal claim; no WhatsApp/KakaoTalk found.",
+    "sources": [
+      "https://english.visitkorea.or.kr/svc/contents/contentsViewCid.do?cmsCid=3434533"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Seomyeon, Busanjin-gu",
+    "city": "Busan",
+    "contact_type": "phone",
+    "contact_value": "+82-51-802-6282",
+    "cuisine": "Korean (hot stone pot bibimbap)",
+    "halal": false,
+    "menu": [],
+    "menu_verified": false,
+    "name": "Woojung's Bibimbap",
+    "notes": "VisitKorea (official Korea Tourism Organization) listing: near Seomyeon Street of Youth, signature dolsot bibimbap plus yeolmu bibimbap and bulgogi dolsot bibimbap, address 45-7 Jungang-daero 692beon-gil, Busanjin-gu, phone +82-51-802-6282. No menu prices on the official listing, so menu_verified=false. No halal claim; no WhatsApp/KakaoTalk found.",
+    "sources": [
+      "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=53652"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Cheongsapo, Haeundae-gu",
+    "city": "Busan",
+    "contact_type": "phone",
+    "contact_value": "+82-51-704-0113",
+    "cuisine": "Korean seafood (grilled shellfish/eel)",
+    "halal": false,
+    "menu": [],
+    "menu_verified": false,
+    "name": "Dohui Grilled Shellfish",
+    "notes": "Visit Busan (official Busan tourism portal) listing: grilled eel and shellfish, seafood stew, abalone porridge, seafood kalguksu and raw-fish bibimbap at Cheongsapo Port, address 157 Cheongsapo-ro, Haeundae-gu, phone +82-51-704-0113. No menu prices on the official listing, so menu_verified=false. No halal claim; no WhatsApp/KakaoTalk found.",
+    "sources": [
+      "https://visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000302003001000&uc_seq=2108"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Yeonsu-gu",
+    "city": "Incheon",
+    "contact_type": "instagram",
+    "contact_value": "@beirut.restaurant2009",
+    "cuisine": "Lebanese / Middle Eastern",
+    "halal": true,
+    "menu": [
+      {
+        "item": "Lentil soup",
+        "price_krw": 4000
+      },
+      {
+        "item": "Tomato soup",
+        "price_krw": 5000
+      },
+      {
+        "item": "Pepperoni pizza",
+        "price_krw": 12000
+      }
+    ],
+    "menu_verified": false,
+    "name": "Beirut Restaurant",
+    "notes": "Official Instagram caption states halal status, Yeonsu-gu location and delivery; menu prices above are from official Instagram posts only (3 items found, not full 6-10 menu, so menu_verified=false). No official WhatsApp/KakaoTalk found. Phone 032-211-9866 appears only on third-party listings, not used as official contact.",
+    "sources": [
+      "https://www.instagram.com/reel/DceGfmTynAK/",
+      "https://www.instagram.com/p/DbTO1ChSEOW/",
+      "https://www.instagram.com/p/DeZkyuZSNkR/"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Yeonsu-gu, Hambak Village",
+    "city": "Incheon",
+    "contact_type": "instagram",
+    "contact_value": "@shosh_incheon",
+    "cuisine": "Uzbek / Central Asian",
+    "halal": true,
+    "menu": [],
+    "menu_verified": false,
+    "name": "Shosh Restaurant (Shosh Incheon)",
+    "notes": "Official Instagram identifies it on-screen as an authentic Uzbek Halal restaurant in Incheon. Menu cover in official video shows MAIN DISHES (e.g. Tabaka) with won prices but prices were not legibly extractable, so no menu prices recorded. Area/address (1F, 4 Hambak-ro 92beon-gil, Yeonsu-gu) is from a secondary Incheon tourism-derived source, not the official account - verify before onboarding. No official WhatsApp/KakaoTalk/phone found.",
+    "sources": [
+      "https://www.instagram.com/reel/Dc8ATFCR3MD/",
+      "https://www.instagram.com/reel/DeTkeRYT6tJ/"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Jemulpo-gu (Uhyeon-ro, Inhyeon-dong)",
+    "city": "Incheon",
+    "contact_type": "phone",
+    "contact_value": "+82-32-764-0064",
+    "cuisine": "Indian / Turkish / Arabian",
+    "halal": false,
+    "menu": [],
+    "menu_verified": false,
+    "name": "Arabesque",
+    "notes": "Verified via official Korea Tourism (VisitKorea) listing: 90-1 Uhyeon-ro, Jemulpo-gu, Incheon; Indian/Turkish cuisine, lamb kebab/curry/barbecue, naan, tandoori chicken. Halal is claimed by third-party halal guides but NOT stated on the official tourism listing or a restaurant official site found, so halal=false per rule. No official menu prices found. A Songdo branch with a different phone (032-859-6900) appears on third-party listings - confirm which branch is active.",
+    "sources": [
+      "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=93483"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Songdo, Yeonsu-gu (107 Haedoji-ro)",
+    "city": "Incheon",
+    "contact_type": "phone",
+    "contact_value": "+82 32-833-8850",
+    "cuisine": "Indian / Nepalese",
+    "halal": false,
+    "menu": [
+      {
+        "item": "Tandoori chicken (half, 2 pcs)",
+        "price_krw": 11000
+      },
+      {
+        "item": "Butter chicken curry",
+        "price_krw": 13500
+      },
+      {
+        "item": "Chili prawn curry",
+        "price_krw": 15500
+      },
+      {
+        "item": "Garlic naan",
+        "price_krw": 3000
+      },
+      {
+        "item": "Sweet naan",
+        "price_krw": 3000
+      }
+    ],
+    "menu_verified": false,
+    "name": "Manokamana Songdo Branch",
+    "notes": "No official website/social found; phone and menu prices are from secondary listings/visitor reports, hence partial and menu_verified=false. Halal claimed in third-party guides only, not official, so halal=false. English-friendly Indian/Nepalese menu in Songdo international area.",
+    "sources": [
+      "https://wanderlog.com/place/details/3053203",
+      "https://superchart.com/en/@suseong-lunch-shelf/songdo-manokamana-a-la-carte-indian-curry/"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Songdo, Yeonsu-gu (70 Convensia-daero)",
+    "city": "Incheon",
+    "contact_type": "phone",
+    "contact_value": "+82 32-858-8883",
+    "cuisine": "Korean fried chicken",
+    "halal": false,
+    "menu": [
+      {
+        "item": "Honey Combo",
+        "price_krw": 23000
+      },
+      {
+        "item": "Soy Garlic Combo",
+        "price_krw": 22000
+      },
+      {
+        "item": "Red Combo",
+        "price_krw": 23000
+      },
+      {
+        "item": "Honey Whole Chicken",
+        "price_krw": 19000
+      },
+      {
+        "item": "Soy Garlic Whole Chicken",
+        "price_krw": 19000
+      },
+      {
+        "item": "Fried Whole Chicken",
+        "price_krw": 21000
+      },
+      {
+        "item": "Yangnyeom Whole Chicken",
+        "price_krw": 22000
+      },
+      {
+        "item": "Honey Boneless",
+        "price_krw": 23000
+      }
+    ],
+    "menu_verified": false,
+    "name": "Kyochon Chicken Songdo No.1",
+    "notes": "Official chain website is kyochon.com; branch address/phone from listing tied to official site. Menu prices are Kyochon's official recommended consumer prices as read from its official menu (checked 2026-12-10 by secondary source); individual stores may charge differently, so menu_verified=false for this branch. No WhatsApp/KakaoTalk official contact found; Korea ordering is phone/app/KakaoTalk gifticons.",
+    "sources": [
+      "https://kyochon.com",
+      "http://www.kyochon.com/main.asp",
+      "https://www.eatfitguide.com/2026/12/kyochon-vs-bhc-vs-bbq-prices-2026-bbq.html"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Songdo, Yeonsu-gu (107 Haedoji-ro)",
+    "city": "Incheon",
+    "contact_type": "phone",
+    "contact_value": "+82 32-831-9288",
+    "cuisine": "Korean fried chicken",
+    "halal": false,
+    "menu": [
+      {
+        "item": "Golden Olive Chicken (whole)",
+        "price_krw": 23000
+      },
+      {
+        "item": "Golden Olive Yangnyeom Chicken",
+        "price_krw": 24500
+      },
+      {
+        "item": "Half Golden Olive + Half Yangnyeom",
+        "price_krw": 24000
+      },
+      {
+        "item": "Golden Olive Boneless",
+        "price_krw": 25000
+      },
+      {
+        "item": "Feel Crunch",
+        "price_krw": 27000
+      },
+      {
+        "item": "Tteokbokki",
+        "price_krw": 7000
+      },
+      {
+        "item": "Cheese Balls (6 pcs)",
+        "price_krw": 6000
+      }
+    ],
+    "menu_verified": false,
+    "name": "BBQ Chicken Songdo Star Branch",
+    "notes": "Official chain website bbq.co.kr and official Instagram @bbq_offi (which lists Incheon Songdo Timespace among renewed stores). Menu prices are BBQ official-menu prices as reported Dec 2026; branch/delivery prices may differ, so menu_verified=false. Popular with foreign customers per Genesis BBQ statement reported 2026-11-17. No official WhatsApp found.",
+    "sources": [
+      "https://www.bbq.co.kr/",
+      "https://www.instagram.com/p/DdDpoUfkpDn/",
+      "https://www.seoulful.guide/guides/korean-fried-chicken-seoul-bbq-what-tourists-order/"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Songdo Central Park, Yeonsu-gu (203 Artcenter-daero)",
+    "city": "Incheon",
+    "contact_type": "phone",
+    "contact_value": "032-832-9992",
+    "cuisine": "Korean fried chicken",
+    "halal": false,
+    "menu": [
+      {
+        "item": "Bburinkle (cheese-seasoned fried chicken)",
+        "price_krw": 23000
+      },
+      {
+        "item": "Kwasak King (extra-crispy fried chicken)",
+        "price_krw": 23000
+      },
+      {
+        "item": "Hot Fried Chicken",
+        "price_krw": 23000
+      },
+      {
+        "item": "Yangnyeom King (sweet-spicy chicken)",
+        "price_krw": 23900
+      },
+      {
+        "item": "Boneless Bburinkle",
+        "price_krw": 25000
+      }
+    ],
+    "menu_verified": false,
+    "name": "bhc Chicken Songdo Central Park",
+    "notes": "Official chain website bhc.co.kr; bhc does not publish prices on its own site and franchisees set their own prices since June 2025. Branch menu/phone above are from a Songdo Central Park English listing, hence partial and menu_verified=false. No official WhatsApp/KakaoTalk found.",
+    "sources": [
+      "https://www.bhc.co.kr/index.asp",
+      "https://songdopark.com/en/shops/bhc-chicken/"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  },
+  {
+    "area": "Songdo Triple Street, Yeonsu-gu",
+    "city": "Incheon",
+    "contact_type": "phone",
+    "contact_value": "+82 32-310-9535",
+    "cuisine": "Korean BBQ (pork)",
+    "halal": false,
+    "menu": [],
+    "menu_verified": false,
+    "name": "Hanam Pig House Songdo Triple Street",
+    "notes": "Official chain website hanampig.co.kr lists cuts (assorted platter, special platter, fresh pork belly, special pork neck, fresh galbi, skirt meat, pork jowl, gabrisal, aged ogyeopsal, makchang) but publishes NO prices, so menu=[] and menu_verified=false. Pork BBQ - explicitly not halal. Branch phone/address from listing tied to official site. No official WhatsApp/KakaoTalk found.",
+    "sources": [
+      "https://www.hanampig.co.kr/",
+      "https://insideseoul.app/brands/hanam-pig-house"
+    ],
+    "status": "partial",
+    "verified_date": "2026-12-13"
+  }
+]
