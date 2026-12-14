@@ -1,0 +1,1917 @@
+{
+  "phase": 1,
+  "verified_date": "2026-12-13",
+  "commission": "none",
+  "note": "Order direct hotel WhatsApp par. Sirf status verified wale app mein lagao; partial/unverified onboarding par confirm karo. International Dubai/India Phase 2 hai.",
+  "restaurants": [
+    {
+      "name": "The Munch Stop",
+      "city": "Lahore",
+      "area": "DHA Phase 8 (Broadway Commercial)",
+      "cuisine": "Burgers, sandwiches, wraps, shakes, chai",
+      "whatsapp": "923124429630",
+      "phone": "923124429630",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "The Smokey Affair (grilled chicken burger)",
+          "price_pkr": 699
+        },
+        {
+          "item": "The Muncher Crunch (zinger burger)",
+          "price_pkr": 799
+        },
+        {
+          "item": "The Golden Grill (sandwich)",
+          "price_pkr": 699
+        },
+        {
+          "item": "The Flame Wrap",
+          "price_pkr": 750
+        },
+        {
+          "item": "Chicken tenders",
+          "price_pkr": null
+        },
+        {
+          "item": "Loaded fries",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://themunchstop.cafe/",
+        "https://www.instagram.com/reel/Df-TtXXN0Ex/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official site: 'Message us on WhatsApp +92 312 4429630', Plaza 160 D Block Broadway Commercial DHA Phase 8. Prices official site crawled 2026-12-13. Delivery fee not public on site."
+    },
+    {
+      "name": "Koyla King Bar B Q",
+      "city": "Lahore",
+      "area": "Bahria Town (Rafi Commercial)",
+      "cuisine": "Charcoal BBQ, karahi, matka biryani, Pakistani",
+      "whatsapp": "923086644567",
+      "phone": "923086644567",
+      "delivery_fee": "Free home delivery (Bahria Town)",
+      "menu": [
+        {
+          "item": "Chicken Karahi (from)",
+          "price_pkr": 1050
+        },
+        {
+          "item": "Mutton Karahi (from)",
+          "price_pkr": 2650
+        },
+        {
+          "item": "Chicken Matka Biryani (from)",
+          "price_pkr": 1100
+        },
+        {
+          "item": "Grilled Fish (from, winter)",
+          "price_pkr": 1000
+        },
+        {
+          "item": "Naan (breakfast menu)",
+          "price_pkr": 40
+        },
+        {
+          "item": "Tea (breakfast menu)",
+          "price_pkr": 180
+        }
+      ],
+      "source_urls": [
+        "https://koylaking-barbq.com/",
+        "https://www.threads.com/@koylakingbarbq/post/Dg33OsSDt1d"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official site: Call or WhatsApp 0308-6644567, free home delivery, Plaza 45-B Rafi Commercial Bahria Town. Main prices official site 2026-12-13; naan/tea from official Threads breakfast post 2026-12-13."
+    },
+    {
+      "name": "Aladdin Fast Food",
+      "city": "Lahore",
+      "area": "Bahria Orchard (Block A, Orchard Tower)",
+      "cuisine": "Pizza, injected broast, fast food",
+      "whatsapp": "923038893799",
+      "phone": "923038893799",
+      "delivery_fee": "Rs 100 under 5 km, Rs 200 from 5 km",
+      "menu": [
+        {
+          "item": "Chicken Tikka Pizza (small)",
+          "price_pkr": 550
+        },
+        {
+          "item": "Creamy Tikka Pizza (small)",
+          "price_pkr": 600
+        },
+        {
+          "item": "Cheese Stuff Pizza (small)",
+          "price_pkr": 700
+        },
+        {
+          "item": "Kabab Stuff Pizza (small)",
+          "price_pkr": 700
+        },
+        {
+          "item": "Quarter Broast with Bun",
+          "price_pkr": 850
+        },
+        {
+          "item": "Half Combination 1 Broast",
+          "price_pkr": 1300
+        },
+        {
+          "item": "Full Combination 1 Broast",
+          "price_pkr": 2500
+        },
+        {
+          "item": "Loaded Fries",
+          "price_pkr": 450
+        }
+      ],
+      "source_urls": [
+        "https://aladdinfastfood.com/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official site: Call or WhatsApp +92 303 8893799, Shop 21 Orchard Tower Bahria Orchard Block A, delivery Rs100 under 5km/Rs200 after. Menu prices official site 2026-12-13 (pizza prices are small size in site menu list)."
+    },
+    {
+      "name": "Meltzo by Chef Umar",
+      "city": "Lahore",
+      "area": "Allama Iqbal Town (Main Boulevard, Jahanzaib Block)",
+      "cuisine": "Smash burgers, chicken, pasta, desserts, mojitos",
+      "whatsapp": null,
+      "phone": "923009446567",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Loaded Fries",
+          "price_pkr": null
+        },
+        {
+          "item": "Beef Burger",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Tacos",
+          "price_pkr": null
+        },
+        {
+          "item": "Creamy Pasta",
+          "price_pkr": null
+        },
+        {
+          "item": "Cheesecake",
+          "price_pkr": null
+        },
+        {
+          "item": "Mojito",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://www.meltzo.com/menu",
+        "https://www.facebook.com/permalink.php?story_fbid=pfbid09XcKQETTTKQ7Jy8t33CQWtMP46fir45Li6RskmQj3KuhRqZE3npZsbumW3B4n9dnl&id=61596349561520",
+        "https://www.instagram.com/reel/DerUaxmtw_P/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Number 0300 9446567 found on official Meltzo FB/IG posts (Nov/Oct 2026) with address 22 Jahanzaib Block Main Boulevard Iqbal Town, BUT WhatsApp explicitly mentioned only for CV/hiring, not confirmed as order WhatsApp — order WhatsApp unverified. Official menu page shows no extractable prices, so no prices listed."
+    },
+    {
+      "name": "Hunza Den Gulberg",
+      "city": "Lahore",
+      "area": "Gulberg (Mall 94, Fashion Ave, Block D1)",
+      "cuisine": "Hunzai / yak meat, burgers, steaks, BBQ, pizza",
+      "whatsapp": "923018994694",
+      "phone": "923018994694",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Mamtu (dumplings)",
+          "price_pkr": null
+        },
+        {
+          "item": "Wood Feast Burger",
+          "price_pkr": null
+        },
+        {
+          "item": "Smoked Yak Meat",
+          "price_pkr": null
+        },
+        {
+          "item": "Mint Margarita",
+          "price_pkr": null
+        },
+        {
+          "item": "Yak Burger Platter",
+          "price_pkr": null
+        },
+        {
+          "item": "Power Lunch Steak & Fries",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/p/Da792uijLNg/",
+        "https://www.instagram.com/p/DbBCUpWDn89/",
+        "https://www.instagram.com/hunzadenlahore"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG @hunzadenlahore posts (Jul-Aug 2026) show WhatsApp 0301-8994694 + Mall 94 Fashion Ave Block D1 Gulberg, takeaway/dine-in/home delivery. No official priced menu found (third-party Snabb menu says not confirmed recently, prices NOT used). Delivery fee not public."
+    },
+    {
+      "name": "Cheesy Space Township",
+      "city": "Lahore",
+      "area": "Township (Sector B1, Asif Tikka Road)",
+      "cuisine": "Pizza",
+      "whatsapp": null,
+      "phone": "923263041122",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Regular Pizza - Small (Chicken Tikka/Fajita/Cheesy Supreme/BBQ Burst)",
+          "price_pkr": 249
+        },
+        {
+          "item": "Regular Pizza - Medium",
+          "price_pkr": 399
+        },
+        {
+          "item": "Regular Pizza - Large",
+          "price_pkr": 699
+        },
+        {
+          "item": "Galaxy Crown Crust Pizza",
+          "price_pkr": 999
+        },
+        {
+          "item": "Milky Way Malai Boti Pizza",
+          "price_pkr": 999
+        },
+        {
+          "item": "Kabab Crust Pizza",
+          "price_pkr": 1099
+        },
+        {
+          "item": "Double Deck Lasania Pizza",
+          "price_pkr": 1199
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/p/DU8TyWsDfi9/",
+        "https://www.facebook.com/cheesyspaceofficial/posts/pfbid02Hfiit2X6ox1tqncskxTNxatmDeNEn2Q8q1p6xoxGsCRp7XUqynHi4tPDxp8NSBJTl"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG/FB menu post 2026-02-19: phone +92-326-3041122, Shop 411 Block 12 Sector B1 Asif Tikka Road Township, home delivery available. WhatsApp not explicitly labelled on that menu — order WhatsApp unverified. Prices are ~10 months old (Feb 2026), re-confirm before app use. Delivery fee not public."
+    },
+    {
+      "name": "Kudo's Caff",
+      "city": "Lahore",
+      "area": "Johar Town (39-Q Johar Town Road, Block Q Phase 2)",
+      "cuisine": "Sports cafe: steaks, burgers, grilled chicken, pasta, loaded fries",
+      "whatsapp": "923110426098",
+      "phone": "924238930582",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Tomahawk Steak 650g",
+          "price_pkr": 4490
+        },
+        {
+          "item": "Flambe Tenderloin 250g",
+          "price_pkr": 3490
+        },
+        {
+          "item": "Parmesan Crusted Steak",
+          "price_pkr": 3290
+        },
+        {
+          "item": "Grilled Chicken with Mushrooms in Tarragon Sauce",
+          "price_pkr": 1490
+        },
+        {
+          "item": "G.O.A.T Cheese Burger",
+          "price_pkr": 1290
+        },
+        {
+          "item": "Burgerinho",
+          "price_pkr": 1340
+        },
+        {
+          "item": "Sau Paulo Cheese Fries",
+          "price_pkr": 1290
+        },
+        {
+          "item": "Creamy Penne",
+          "price_pkr": 1090
+        }
+      ],
+      "source_urls": [
+        "https://www.kudoscaff.com/post/restaurants-and-cafes-in-johar-town-lahore"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official site (updated 2026-10-24): Call +92 42 38930582 (landline, not WhatsApp) or WhatsApp +92 311 0426098. Prices from official site menu summary. Delivery fee not public."
+    },
+    {
+      "name": "Coffeumm",
+      "city": "Lahore",
+      "area": "DHA Phase 5 (93-CCA Sector C)",
+      "cuisine": "Specialty coffee, all-day breakfast, cafe, sandwiches, desserts",
+      "whatsapp": "923288448441",
+      "phone": "923288448441",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Eggs On Fire",
+          "price_pkr": 1749
+        },
+        {
+          "item": "Turkish Egg",
+          "price_pkr": 1649
+        },
+        {
+          "item": "English Breakfast",
+          "price_pkr": 1849
+        },
+        {
+          "item": "Buttermilk Chicken Sando",
+          "price_pkr": 1749
+        },
+        {
+          "item": "Smashed Slider",
+          "price_pkr": 1849
+        },
+        {
+          "item": "Fettuccine Alfredo",
+          "price_pkr": 2149
+        },
+        {
+          "item": "Espresso",
+          "price_pkr": 549
+        },
+        {
+          "item": "Latte",
+          "price_pkr": 790
+        },
+        {
+          "item": "Spanish Latte",
+          "price_pkr": 840
+        },
+        {
+          "item": "Chocolate Ganache Cake (slice)",
+          "price_pkr": 899
+        }
+      ],
+      "source_urls": [
+        "https://www.coffeumm.co/menu",
+        "https://www.coffeumm.co/visit-us"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official site: phone 0328 8448441 with WhatsApp link, 93-CCA Sector C DHA Phase 5. Menu page: 'Menu last checked 30 Nov 2026', prices in PKR, delivery prices may differ (delivery via foodpanda per visit page, fee not public)."
+    },
+    {
+      "name": "Shan-e-Lahore",
+      "city": "Lahore",
+      "area": "Gulberg II (113-D Main Market)",
+      "cuisine": "Desi: halwa puri, karahi, handi, BBQ, tawa taka tak",
+      "whatsapp": "923001374010",
+      "phone": "924235242650",
+      "delivery_fee": "Distance-based, shown before ordering (amount not public)",
+      "menu": [
+        {
+          "item": "Halwa Puri / Desi Nashta",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Karahi",
+          "price_pkr": null
+        },
+        {
+          "item": "Mutton & Beef Karahi",
+          "price_pkr": null
+        },
+        {
+          "item": "Bar-B.Q.",
+          "price_pkr": null
+        },
+        {
+          "item": "Tawa Taka Tak",
+          "price_pkr": null
+        },
+        {
+          "item": "Desi Handi",
+          "price_pkr": null
+        },
+        {
+          "item": "Afghani",
+          "price_pkr": null
+        },
+        {
+          "item": "Rice",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://shanelahore.com/",
+        "https://shanelahore.com/contact",
+        "https://shanelahore.com/terms"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "IMPORTANT correction to growth plan: landline 042 35242650 is NOT WhatsApp; official contact page lists separate WhatsApp 0300 1374010. Official menu page prices not extractable in public text, so items listed without prices. Terms: delivery charge depends on distance from restaurant, seen before ordering."
+    },
+    {
+      "name": "Dough Joe Johar Town",
+      "city": "Lahore",
+      "area": "Johar Town",
+      "cuisine": "Pizza, burgers, pasta, fast food",
+      "whatsapp": null,
+      "phone": "923041116686",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Melting Joe (beef burger, from)",
+          "price_pkr": 1250
+        },
+        {
+          "item": "Dynamite Smash (beef burger, from)",
+          "price_pkr": 840
+        },
+        {
+          "item": "Fire Beef Burger (from)",
+          "price_pkr": 880
+        },
+        {
+          "item": "Premium Bite Beef Burger (from)",
+          "price_pkr": 850
+        },
+        {
+          "item": "Behari Kabab Pizza",
+          "price_pkr": null
+        },
+        {
+          "item": "Jalapeno Cheese Sticks",
+          "price_pkr": null
+        },
+        {
+          "item": "Creamy Pasta",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://doughjoe.pk/menu/beef-burgers",
+        "https://www.instagram.com/p/DKbnpXfsHDT/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official site doughjoe.pk + IG @doughjoeofficial: UAN/order number 0304 111 66 86, Johar Town branch. Number labelled UAN/order, not explicitly WhatsApp — order WhatsApp unverified. Beef burger prices official site (crawled ~45 days ago). Delivery fee not public."
+    },
+    {
+      "name": "Lahori Restaurant Valencia",
+      "city": "Lahore",
+      "area": "Valencia Town (10-H1 Commercial Market)",
+      "cuisine": "Pakistani: BBQ, karahi, handi, Chinese, fast food",
+      "whatsapp": null,
+      "phone": "923220000605",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Chicken Jalfrezi Handi (half, Jul 2025 post)",
+          "price_pkr": 750
+        },
+        {
+          "item": "Chicken Karahi",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Biryani",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Qorma",
+          "price_pkr": null
+        },
+        {
+          "item": "BBQ Platter",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Pizza",
+          "price_pkr": null
+        },
+        {
+          "item": "Fish Burger",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/p/DMKwth9qNBM/",
+        "https://www.instagram.com/reel/DSUfl_wCMy5/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG @lahorirestaurantpk: 'FOR DELIVERY 0322 0000605', 10-H1 Valencia Town. WhatsApp not explicitly labelled — order WhatsApp unverified. Only priced item from official IG is old (2025-07-16); third-party menu prices NOT used. Delivery fee not public."
+    },
+    {
+      "name": "MOSHI Sushi",
+      "city": "Lahore",
+      "area": "Cantt (pickup); delivery DHA 1-4, Gulberg, Cantt",
+      "cuisine": "Japanese push-pop sushi",
+      "whatsapp": "923234774700",
+      "phone": "923234774700",
+      "delivery_fee": "PKR 250 (DHA 1-4, Gulberg & Cantt); Cantt pickup free",
+      "menu": [
+        {
+          "item": "California Futo Maki (10 pcs push-pop)",
+          "price_pkr": 2500
+        },
+        {
+          "item": "Spicy Tuna Futo Maki (10 pcs push-pop)",
+          "price_pkr": 2500
+        },
+        {
+          "item": "Spicy Salmon Futo Maki (10 pcs push-pop)",
+          "price_pkr": 2500
+        }
+      ],
+      "source_urls": [
+        "https://moshipk.com/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official site: phone +923234774700 with 'Message us on WhatsApp' button, delivery PKR 250 to DHA 1-4/Gulberg/Cantt, pickup Cantt only, bank transfer only, order cutoffs 1PM/6PM. Only 3 menu items exist on official menu."
+    },
+    {
+      "name": "CD Cafe Delice",
+      "city": "Lahore",
+      "area": "Model Town (C Block, Bank Square Market)",
+      "cuisine": "Pan-Asian fusion, Chinese, continental",
+      "whatsapp": null,
+      "phone": "923214012224",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Solo Combo (Chinese gravy+rice or chowmein + drink)",
+          "price_pkr": 1150
+        },
+        {
+          "item": "Duo Combo",
+          "price_pkr": 2250
+        },
+        {
+          "item": "Family Combo",
+          "price_pkr": 4700
+        },
+        {
+          "item": "Dumplings",
+          "price_pkr": 750
+        },
+        {
+          "item": "Kung Pao Fries",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Tempura",
+          "price_pkr": null
+        },
+        {
+          "item": "Sweet Chilli Chicken with Fried Rice",
+          "price_pkr": null
+        },
+        {
+          "item": "Bangkok Street Beef",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/p/DfwolpWjdcb/",
+        "https://www.instagram.com/p/DaNk4eFJ_CV/",
+        "https://www.instagram.com/p/DbV0JuUCgRO/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG @cafedelicelahore: combos priced in 2026-11-15 post, dumplings Rs750 + 'ORDER NOW +92 321 4012224' in 2026-06-30 post, Bank Square Market Model Town, takeaway/delivery/dine-in. WhatsApp not explicitly labelled — order WhatsApp unverified. Delivery fee not public."
+    },
+    {
+      "name": "Resonate Lounge",
+      "city": "Lahore",
+      "area": "Model Town (37-C Bank Square Market)",
+      "cuisine": "Cafe: fast food, continental, Chinese, coffee, mocktails",
+      "whatsapp": "923111147477",
+      "phone": "923111147477",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Grill Chicken Sandwich",
+          "price_pkr": null
+        },
+        {
+          "item": "Signature Beef Smash Burger",
+          "price_pkr": null
+        },
+        {
+          "item": "Signature Alfredo Pasta",
+          "price_pkr": null
+        },
+        {
+          "item": "Napoleon Chicken",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Wrap",
+          "price_pkr": null
+        },
+        {
+          "item": "Pina Colada / Mocktails",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/reel/DT_s9hflD8i/",
+        "https://www.instagram.com/p/DPGEhIXDWwh/",
+        "https://www.instagram.com/resonate.lounge"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG @resonate.lounge video (2026-01-27) shows WhatsApp 03-111-147-477 + 37-C Bank Square Model Town, call for delivery. No official priced menu found (Snabb menu says not confirmed recently, prices NOT used). Delivery fee not public."
+    },
+    {
+      "name": "AFC Iqbal Town",
+      "city": "Lahore",
+      "area": "Allama Iqbal Town (22 Gulshan Block, Dubai Chowk) - status unclear",
+      "cuisine": "Fast food: pizza, burgers, fried chicken",
+      "whatsapp": null,
+      "phone": "923004143890",
+      "delivery_fee": null,
+      "menu": [],
+      "source_urls": [
+        "https://www.facebook.com/afciqbaltown/posts/pfbid02vDB9CkuaGPiRw9xhVERX6b1o17DGUq3e36ovWhMTh7fqDVxTUbQeEVDx3QhJPVH6l",
+        "https://www.facebook.com/afciqbaltown/posts/pfbid0vagYNsqZbP7M7rwrXfoJ4CVGsT8DnfTJKWFDwrbnM2WNcS82t2Yo2SCFyuKjG3b1l"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "unverified",
+      "notes": "unverified — app mein mat lagao. Official FB 2026-12-01: 'AFC Is Soon Offering Delivery', menu 'being uploaded soon', dine-in not returning yet; location listed permanently closed on third-party listing. Number 0300-4143890 is from Feb 2025 posts (with landlines 042-37802100-02), not confirmed current. No current menu/prices."
+    },
+    {
+      "name": "M21 Kitchen",
+      "city": "Lahore",
+      "area": "Wapda Town (also Gulshan-e-Ravi)",
+      "cuisine": "Pizza, burgers, fast food",
+      "whatsapp": "923045777621",
+      "phone": "923045777621",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Deal 05 Double Zinger (2 Mighty Zinger + fries + 2 drinks)",
+          "price_pkr": 999
+        },
+        {
+          "item": "21-inch Char Flavour Pizza",
+          "price_pkr": 3499
+        },
+        {
+          "item": "Mighty Zinger Burger",
+          "price_pkr": null
+        },
+        {
+          "item": "Kalzone Bite",
+          "price_pkr": null
+        },
+        {
+          "item": "Meat Stick",
+          "price_pkr": null
+        },
+        {
+          "item": "Loaded Fries",
+          "price_pkr": null
+        },
+        {
+          "item": "Fusion Wrap",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/p/DemX7cZoqxA/",
+        "https://www.instagram.com/p/DemYLoLoqRu/",
+        "https://www.facebook.com/M21Kitchen/posts/pfbid0wNsXn5VihTLHDwiQRtWWQGr4PQJCN1v6rXfaTTjRvoFsyWFn8nhBbSF25ucDVjoSl"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG @m21kitchenofficial Oct 2026: order 0304-5777621 (also 0310-5777721, 0340-3666621), Wapda Town + Gulshan-e-Ravi, delivery/dine-in/takeaway. Brand FB reply directed customers to WhatsApp the listed numbers, but number not explicitly labelled 'WhatsApp order' in recent posts — treat as probable, confirm on onboarding. Deal prices Oct 2026. Delivery fee not public."
+    },
+    {
+      "name": "PRO asian",
+      "city": "Lahore",
+      "area": "Liberty Market, Gulberg (Ahad Arcade Plaza, Noor Jahan Road)",
+      "cuisine": "Asian: dumplings, Korean hot pot, chowmein, bao, pasta",
+      "whatsapp": null,
+      "phone": "923024193273",
+      "delivery_fee": "Free delivery across Lahore (per official deal posts, Aug-Dec 2026)",
+      "menu": [
+        {
+          "item": "Pan Seared Dumplings (6 pcs)",
+          "price_pkr": 999
+        },
+        {
+          "item": "Signature Flavor Dumplings (6 pcs)",
+          "price_pkr": 999
+        },
+        {
+          "item": "Hot Pot (single)",
+          "price_pkr": 1550
+        },
+        {
+          "item": "Chicken Chowmein",
+          "price_pkr": 999
+        },
+        {
+          "item": "Chicken Alfredo Pasta",
+          "price_pkr": 999
+        },
+        {
+          "item": "Chicken & Rice Bowl",
+          "price_pkr": 999
+        },
+        {
+          "item": "Loaded Fries",
+          "price_pkr": 650
+        },
+        {
+          "item": "Deal 1 (hot pot + dumplings + chowmein)",
+          "price_pkr": 3000
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/p/DcZNw3OkSRa/",
+        "https://www.instagram.com/p/DgiVA9bOveS/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG @proasian_official full menu post 2026-08-23: phone 0302 4193273, Liberty Market Noor Jahan Road Ahad Arcade Plaza, free delivery on first order in menu note; deal posts say free delivery across Lahore. WhatsApp not explicitly labelled — order WhatsApp unverified. Note commenters reported unanswered calls (Aug 2026)."
+    },
+    {
+      "name": "Chipsy King Garden Town",
+      "city": "Lahore",
+      "area": "Garden Town (1 Aurangzaib Block, New Garden Town)",
+      "cuisine": "Fast food: loaded fries, burgers, pizza, sandwiches, wraps",
+      "whatsapp": "923001244779",
+      "phone": "923001244779",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Classic Loaded Fries",
+          "price_pkr": null
+        },
+        {
+          "item": "Cocktail Sandwich",
+          "price_pkr": null
+        },
+        {
+          "item": "Monza Shroom Burger",
+          "price_pkr": null
+        },
+        {
+          "item": "Pizza",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Wrap",
+          "price_pkr": null
+        },
+        {
+          "item": "Club Sandwich",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/p/DbbduMjkfIL/",
+        "https://www.instagram.com/p/DHA8-ayNDae/",
+        "https://www.instagram.com/p/Db_jTsgtVUT/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG @chipsykingofficial: Garden Town delivery 0300-1244779 (recent Jul-Aug 2026 posts), WhatsApp icon with same number in Mar 2025 posts. No recent official priced menu found, so no prices listed. Delivery fee not public. DHA branch number 0323-4617033 also listed."
+    },
+    {
+      "name": "Muffinns Faisal Town",
+      "city": "Lahore",
+      "area": "Faisal Town (B Block, opposite Jalal Sons)",
+      "cuisine": "Cafe & grill: Chinese, continental, fast food, pizza, coffee, desserts, cakes",
+      "whatsapp": null,
+      "phone": "923058481000",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Special Pizza",
+          "price_pkr": null
+        },
+        {
+          "item": "Club Sandwich",
+          "price_pkr": null
+        },
+        {
+          "item": "Special Zinger Burger",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Chilli Dry",
+          "price_pkr": null
+        },
+        {
+          "item": "Chicken Kung Pao",
+          "price_pkr": null
+        },
+        {
+          "item": "Cashew Nut Chicken",
+          "price_pkr": null
+        },
+        {
+          "item": "Lotus Dessert",
+          "price_pkr": null
+        },
+        {
+          "item": "Cakes",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/reel/DLArD_hN8hl/",
+        "https://www.instagram.com/p/DRcp9UmlzxW/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG @muffinnscafegrill.lahore: delivery numbers 0305 848 1000 / 0328 848 1000, B Block Faisal Town opposite Jalal Sons; landline 042 3519 6546 also listed (not WhatsApp). WhatsApp not explicitly labelled — order WhatsApp unverified. No current official priced menu (only old buffet/combo promos), so no prices listed."
+    },
+    {
+      "name": "Zakir Tikka Faisal Town",
+      "city": "Lahore",
+      "area": "Faisal Town (Moon Market / Civic Centre)",
+      "cuisine": "BBQ, karahi, tawa, desi",
+      "whatsapp": "923004070469",
+      "phone": "923004070469",
+      "delivery_fee": "Free home delivery (per official Jun 2026 post)",
+      "menu": [
+        {
+          "item": "Chicken Karahi 1KG (discount price, Jun 2026)",
+          "price_pkr": 1999
+        },
+        {
+          "item": "Half Chicken Karahi (discount price, Jun 2026)",
+          "price_pkr": 1099
+        },
+        {
+          "item": "5 Kabab + 1L Cold Drink (Jun 2026)",
+          "price_pkr": 999
+        },
+        {
+          "item": "Malai Boti 1 Seekh (discount price, Jun 2026)",
+          "price_pkr": 450
+        },
+        {
+          "item": "Chicken Tikka",
+          "price_pkr": null
+        },
+        {
+          "item": "White Karahi",
+          "price_pkr": null
+        },
+        {
+          "item": "Tawa Piece",
+          "price_pkr": null
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/reel/DZkqmA-gFix/",
+        "https://www.facebook.com/reel/1010802144912594/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "partial",
+      "notes": "Official IG @zakirtikkafaisaltown / FB Zakir Tikka - Faisal Town Jun 2026: delivery 0300-4070469, free home delivery, discount prices as listed (summer deal, may have changed). WhatsApp label seen on Nov 2026 promotional posts with same number, not on official brand post — confirm on onboarding."
+    },
+    {
+      "area": "E-11/2 Markaz (delivery G-9/G-10/G-11/F-10/F-11 etc.)",
+      "city": "Islamabad",
+      "cuisine": "Burgers, Fast Food",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Fast Lane Fries",
+          "price_pkr": 240
+        },
+        {
+          "item": "PitCrew Loaded Fries",
+          "price_pkr": 690
+        },
+        {
+          "item": "Dynamite Speed Wrap",
+          "price_pkr": 640
+        },
+        {
+          "item": "Classic Pit Smash Burger",
+          "price_pkr": 790
+        },
+        {
+          "item": "Pepperoni Fuel Smash Burger",
+          "price_pkr": 920
+        },
+        {
+          "item": "Steak Grand Prix Burger",
+          "price_pkr": 990
+        },
+        {
+          "item": "Classic Zinger GP Burger",
+          "price_pkr": 730
+        },
+        {
+          "item": "Solo Stint (2 chicken pieces+fries+dip+drink)",
+          "price_pkr": 790
+        }
+      ],
+      "name": "Pitstop Burgers",
+      "notes": "Official site: 'Order on WhatsApp' + number, full priced menu, delivery zones listed; delivery fee not published.",
+      "phone": "+923055284859",
+      "source_urls": [
+        "https://pitstop.com.pk/"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923055284859"
+    },
+    {
+      "area": "Kohsar Market, F-6/3",
+      "city": "Islamabad",
+      "cuisine": "Japanese/Sushi, Steakhouse, Thai, Continental, Cafe",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Hi-Tea Platter",
+          "price_pkr": 2499
+        },
+        {
+          "item": "Hot & Sour Soup",
+          "price_pkr": 849
+        },
+        {
+          "item": "Yara Signature Chicken Burger",
+          "price_pkr": 1799
+        },
+        {
+          "item": "Premium Tenderloin Steak",
+          "price_pkr": 3049
+        },
+        {
+          "item": "Thai Chicken Chilli Dry",
+          "price_pkr": 1549
+        },
+        {
+          "item": "Fettuccine Alfredo Chicken",
+          "price_pkr": 1949
+        },
+        {
+          "item": "Yara Signature Maki",
+          "price_pkr": 3499
+        },
+        {
+          "item": "Café Latte",
+          "price_pkr": 759
+        }
+      ],
+      "name": "Yara Restaurant, Café & Hookah Lounge",
+      "notes": "Official site: order confirmed on WhatsApp at this number; prices +tax per site; delivery fee not published.",
+      "phone": "+923091119272",
+      "source_urls": [
+        "https://thehouseofyara.com/"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923091119272"
+    },
+    {
+      "area": "F-6 Markaz (Square Plaza, Floor 5)",
+      "city": "Islamabad",
+      "cuisine": "Continental Cafe, Burgers, Pasta, Steaks",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Korean Wings",
+          "price_pkr": 1360
+        },
+        {
+          "item": "Loaded Fries",
+          "price_pkr": 1050
+        },
+        {
+          "item": "Chicken Tacos",
+          "price_pkr": 1150
+        },
+        {
+          "item": "Alfredo Pasta",
+          "price_pkr": 1680
+        },
+        {
+          "item": "Tarragon Chicken",
+          "price_pkr": 2010
+        },
+        {
+          "item": "Chicken Chilli Dry",
+          "price_pkr": 2100
+        },
+        {
+          "item": "Club Sandwich",
+          "price_pkr": 1290
+        },
+        {
+          "item": "Classic Smash Beef Burger (Double Pattie)",
+          "price_pkr": 1720
+        }
+      ],
+      "name": "Le Balto Rooftop Café",
+      "notes": "Official site contact page: 'Phone / WhatsApp: +92 333 2171111'; priced menu page. WhatsApp mainly reservations; confirm delivery before app listing. Delivery fee not published.",
+      "phone": "+923332171111",
+      "source_urls": [
+        "https://le-balto1.netlify.app/menu",
+        "https://le-balto1.netlify.app/contact"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923332171111"
+    },
+    {
+      "area": "F-7 Markaz (Plot 1-B, near Hill View Hotel)",
+      "city": "Islamabad",
+      "cuisine": "Shinwari, Afghan, BBQ, Karahi",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Shinwari Lamb Karahi (Half)",
+          "price_pkr": 2750
+        },
+        {
+          "item": "Mutton Karahi (Half)",
+          "price_pkr": 2850
+        },
+        {
+          "item": "Lamb Rosh",
+          "price_pkr": 5350
+        },
+        {
+          "item": "Kabuli Pulao (Beef)",
+          "price_pkr": 1350
+        },
+        {
+          "item": "Chicken Makhni Handi (Half)",
+          "price_pkr": 1850
+        },
+        {
+          "item": "Chapli Kabab (2 Pcs)",
+          "price_pkr": 1350
+        },
+        {
+          "item": "Malai Boti (8 Pcs)",
+          "price_pkr": 1999
+        },
+        {
+          "item": "BBQ Chatkhara Wings (6 Pcs)",
+          "price_pkr": 799
+        }
+      ],
+      "name": "Khyber Shinwari F7",
+      "notes": "Official site FAQ: home delivery, 'Call 0336 6082353 or WhatsApp us to place your order'; prices excl. tax; delivery fee not published.",
+      "phone": "+923366082353",
+      "source_urls": [
+        "https://www.khybershinwarif7.com/"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923366082353"
+    },
+    {
+      "area": "PWD (342 A, Block A)",
+      "city": "Islamabad",
+      "cuisine": "Chinese (Pakistani Chinese)",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Jik Jik Special Soup",
+          "price_pkr": 350
+        },
+        {
+          "item": "Chicken Wings 10 Pcs",
+          "price_pkr": 750
+        },
+        {
+          "item": "Lunch Box 1",
+          "price_pkr": 899
+        },
+        {
+          "item": "Chicken Chowmein",
+          "price_pkr": 600
+        },
+        {
+          "item": "Chicken Fried Rice",
+          "price_pkr": 750
+        },
+        {
+          "item": "Chicken Manchurian with Rice",
+          "price_pkr": 799
+        },
+        {
+          "item": "Chicken Chilli Dry with Rice",
+          "price_pkr": 999
+        },
+        {
+          "item": "Chicken Momos",
+          "price_pkr": 399
+        }
+      ],
+      "name": "Jik Jik Chinese PWD",
+      "notes": "Official site: 'Order on WhatsApp' with branch number 03446116817; full priced menu; delivery fee not published.",
+      "phone": "+923446116817",
+      "source_urls": [
+        "https://jikjikchinese.sitey.pk/"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923446116817"
+    },
+    {
+      "area": "DHA Phase 1 (Link Road, Sector B)",
+      "city": "Islamabad",
+      "cuisine": "Pakistani BBQ/Karahi, Fast Food, Pizza, Coffee",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Rare Special Burger",
+          "price_pkr": 945
+        },
+        {
+          "item": "Zinger Burger",
+          "price_pkr": 850
+        },
+        {
+          "item": "Club Sandwich",
+          "price_pkr": 850
+        },
+        {
+          "item": "Cappuccino",
+          "price_pkr": 600
+        },
+        {
+          "item": "Malai Boti",
+          "price_pkr": 1400
+        },
+        {
+          "item": "Chicken Karahi",
+          "price_pkr": 2000
+        },
+        {
+          "item": "Mutton Shinwari Karahi",
+          "price_pkr": 3990
+        },
+        {
+          "item": "Roghni Naan",
+          "price_pkr": 130
+        }
+      ],
+      "name": "Rare Cuisines",
+      "notes": "Official site: wa.me/923355211111 'Call or message us on WhatsApp'; priced items on homepage (Rare Special Pizza/Spanish Latte are 'from' prices, excluded). Delivery fee/availability not published — confirm before app listing.",
+      "phone": "+923355211111",
+      "source_urls": [
+        "https://rare-cuisines.vercel.app/"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923355211111"
+    },
+    {
+      "area": "DHA Phase 2, Sector E (also Bahria Town Phase 7)",
+      "city": "Islamabad",
+      "cuisine": "Steakhouse, American, Italian",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Chilli Garlic Prawns",
+          "price_pkr": 1250
+        },
+        {
+          "item": "Chicken Quesadillas",
+          "price_pkr": 990
+        },
+        {
+          "item": "Club Sandwich",
+          "price_pkr": 1290
+        },
+        {
+          "item": "Fire Special Steak",
+          "price_pkr": 2590
+        },
+        {
+          "item": "Peppercorn Steak",
+          "price_pkr": 2550
+        },
+        {
+          "item": "T-Bone Steak (375-450g)",
+          "price_pkr": 2990
+        },
+        {
+          "item": "Rib-eye Steak (275-350g)",
+          "price_pkr": 3250
+        },
+        {
+          "item": "Chicken Alfredo Pasta",
+          "price_pkr": 1790
+        }
+      ],
+      "name": "Fire n Steakhouse (DHA 2 branch)",
+      "notes": "Official site FAQ: direct orders by hotline 0309 2449999 or WhatsApp via website; DHA 2 Islamabad branch listed; delivery fee not published.",
+      "phone": "+92512742200",
+      "source_urls": [
+        "https://www.firensteakhouse.com/menu",
+        "https://www.firensteakhouse.com/gallery"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923092449999"
+    },
+    {
+      "area": "DHA Phase 2, Sector D (Plaza 28, Iqbal Boulevard)",
+      "city": "Islamabad",
+      "cuisine": "Desi, Paratha Rolls, Karahi, BBQ, Biryani, Chinese",
+      "delivery_fee": "Free home delivery in DHA 2 on minimum order Rs 1,000 (official Instagram)",
+      "menu": [
+        {
+          "item": "Chicken Paratha Roll (from)",
+          "price_pkr": 390
+        },
+        {
+          "item": "Special Paratha Roll (from)",
+          "price_pkr": 550
+        },
+        {
+          "item": "Chicken Karahi (Half)",
+          "price_pkr": 1350
+        },
+        {
+          "item": "Chicken Karahi (Full)",
+          "price_pkr": 2250
+        },
+        {
+          "item": "Seekh Kabab (4 pcs)",
+          "price_pkr": 1150
+        },
+        {
+          "item": "BBQ Platter for 2",
+          "price_pkr": 3200
+        },
+        {
+          "item": "Chilman Biryani Special (Half)",
+          "price_pkr": 1300
+        },
+        {
+          "item": "Chicken Chowmein",
+          "price_pkr": 1050
+        }
+      ],
+      "name": "Hot n Chilli DHA 2",
+      "notes": "Official Instagram @hotnchillidha2 posts (2026-12-03 / 2026-11-28): WhatsApp 0305-1245555, prices as shown ('from' where stated), GST card 5%/cash 15% per post.",
+      "phone": "+92518990443",
+      "source_urls": [
+        "https://www.instagram.com/reel/DgfQYikJbXu/",
+        "https://www.instagram.com/p/DgSY2XNtYtI/"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923051245555"
+    },
+    {
+      "area": "Bahria Town Phase IV (Omnia Heights, Paradise Commercial)",
+      "city": "Islamabad",
+      "cuisine": "Pakistani, Italian, Pan-Asian",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "B.B.Q Special Platter (2 persons)",
+          "price_pkr": 3495
+        },
+        {
+          "item": "Chilman Biryani (Half)",
+          "price_pkr": 795
+        },
+        {
+          "item": "Chilman Biryani (Full)",
+          "price_pkr": 1295
+        },
+        {
+          "item": "Siciliana Pizza",
+          "price_pkr": 2450
+        },
+        {
+          "item": "Fettuccine Alfredo",
+          "price_pkr": 1195
+        },
+        {
+          "item": "Sizzling Steak",
+          "price_pkr": 2695
+        },
+        {
+          "item": "Chicken Chilli Dry",
+          "price_pkr": 1095
+        }
+      ],
+      "name": "IL Gusto Café & Restaurant",
+      "notes": "Official site menu page: 'send us your table details on WhatsApp', mobile 0316-5903630 listed; prices excl. GST. Only 7 priced entries published; delivery not stated — confirm delivery before app listing.",
+      "phone": "+92516108123",
+      "source_urls": [
+        "https://ilgustocafe.netlify.app/menu/"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923165903630"
+    },
+    {
+      "area": "Bahria Town Phase 8 (delivers Bahria 7/8 + DHA 1-4 Islamabad/Rawalpindi)",
+      "city": "Islamabad",
+      "cuisine": "Pakistani, Shinwari, Charcoal BBQ, Handi",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Chicken Makhni Handi (Half)",
+          "price_pkr": 1450
+        },
+        {
+          "item": "Chicken Makhni Handi (Full)",
+          "price_pkr": 2300
+        },
+        {
+          "item": "Shinwari Mutton Karahi (Half KG)",
+          "price_pkr": 2050
+        },
+        {
+          "item": "Shinwari Mutton Karahi (1 KG)",
+          "price_pkr": 3950
+        },
+        {
+          "item": "Peshawari Chapli Kebab (Half KG)",
+          "price_pkr": 899
+        },
+        {
+          "item": "Peshawari Chapli Kebab (1 KG)",
+          "price_pkr": 1599
+        },
+        {
+          "item": "Lahori Chicken Karahi (Half)",
+          "price_pkr": 1200
+        },
+        {
+          "item": "Lahori Chicken Karahi (Full)",
+          "price_pkr": 1999
+        }
+      ],
+      "name": "Kotal Restaurant",
+      "notes": "Official site: WhatsApp order hotline +92 330 1626747 / +92 327 6400500. CAUTION: physical address is Bahria Town Phase 8, Rawalpindi — included for Bahria/DHA Islamabad delivery coverage; delivery fee not published.",
+      "phone": "+923276400500",
+      "source_urls": [
+        "https://kotal.pk/restaurant-menu/handi/chicken-makhni-handi/",
+        "https://kotal.pk/restaurant-menu/shinwari/shinwari-mutton-karahi/",
+        "https://kotal.pk/restaurant-menu/bbq/peshawari-chapli-kebab/",
+        "https://kotal.pk/restaurant-menu/chicken-karahi/lahori-chicken-karahi/"
+      ],
+      "status": "verified",
+      "verified_date": "2026-12-13",
+      "whatsapp": "923301626747"
+    },
+    {
+      "name": "Cheese O'Clock",
+      "city": "Karachi",
+      "area": "DHA Phase 6 (Rahat Commercial)",
+      "cuisine": "Pizza, Burgers, Fast Food",
+      "whatsapp": "923009367865",
+      "phone": "+923009367865",
+      "delivery_fee": "Rs 200 (DHA Phases 1-7, Clifton Blocks 3-9); Rs 250 (DHA Phase 8, Emaar/Creek Vista, Clifton Blocks 1-2)",
+      "menu": [
+        {
+          "item": "Crispy Signature Burger",
+          "price_pkr": 650
+        },
+        {
+          "item": "Signature Cheese Dipped Burger",
+          "price_pkr": 750
+        },
+        {
+          "item": "Nashville Authentic (Hot) Burger",
+          "price_pkr": 750
+        },
+        {
+          "item": "Shawarma Pizza — Large",
+          "price_pkr": 2100
+        },
+        {
+          "item": "Crown Crust Pizza — Large",
+          "price_pkr": 2100
+        },
+        {
+          "item": "Fajita Pizza — Medium",
+          "price_pkr": 1399
+        },
+        {
+          "item": "Chicken Tikka Pizza — Large",
+          "price_pkr": 1899
+        },
+        {
+          "item": "Signature Loaded Fries",
+          "price_pkr": 700
+        },
+        {
+          "item": "Pan Slice",
+          "price_pkr": 350
+        },
+        {
+          "item": "Soft Drink 345ml",
+          "price_pkr": 120
+        }
+      ],
+      "source_urls": [
+        "https://www.cheeseoclock.net/",
+        "https://www.cheeseoclock.net/menu"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official website par WhatsApp order wazeh: message 0300 9367865. Delivery sirf DHA/Clifton."
+    },
+    {
+      "name": "Cafe Clifton",
+      "city": "Karachi",
+      "area": "DHA Phase 5 (Khayaban-e-Shamsheer, Saba Commercial)",
+      "cuisine": "Pakistani, BBQ, Fast Food, Pan-Asian",
+      "whatsapp": "923137770909",
+      "phone": "+923137770909",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Garlic Fries",
+          "price_pkr": 320
+        },
+        {
+          "item": "Garlic Naan",
+          "price_pkr": 90
+        },
+        {
+          "item": "Green Tikka",
+          "price_pkr": 550
+        },
+        {
+          "item": "Honey Chili Wings",
+          "price_pkr": 849
+        },
+        {
+          "item": "Malai Tikka",
+          "price_pkr": 550
+        },
+        {
+          "item": "Masala Fries",
+          "price_pkr": 380
+        },
+        {
+          "item": "Mayo Garlic Broast",
+          "price_pkr": 550
+        },
+        {
+          "item": "Kung Pao Chicken",
+          "price_pkr": 1099
+        }
+      ],
+      "source_urls": [
+        "https://cafeclifton.pk/shop/page/8/",
+        "https://www.facebook.com/cafecliftonpk/posts/pfbid08iD4MA9MzGTfk2qf9FCS7C4f1HYJGhNJt4NXQKKbTmiZbSdn15zSsQSpJzFjw7RVl"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "WhatsApp/Call 0313-7770909 official Facebook post par; menu prices official cafeclifton.pk shop page par. Delivery fee official source par wazeh nahi mili."
+    },
+    {
+      "name": "Wok Guys",
+      "city": "Karachi",
+      "area": "PECHS Block 2, Main Tariq Road (Ozan Cube)",
+      "cuisine": "Chinese, Asian",
+      "whatsapp": "923712446373",
+      "phone": "+923712446373",
+      "delivery_fee": "From Rs 200 (distance ke hisab se)",
+      "menu": [
+        {
+          "item": "Chicken Corn Soup",
+          "price_pkr": 350
+        },
+        {
+          "item": "Dynamite Chicken",
+          "price_pkr": 699
+        },
+        {
+          "item": "Chicken Chowmein",
+          "price_pkr": 899
+        },
+        {
+          "item": "Chicken Manchurian",
+          "price_pkr": 1099
+        },
+        {
+          "item": "Kung Pao Chicken",
+          "price_pkr": 1099
+        },
+        {
+          "item": "Black Pepper Beef",
+          "price_pkr": 1299
+        },
+        {
+          "item": "Chicken Fried Rice",
+          "price_pkr": 799
+        },
+        {
+          "item": "Sichuan Dumpling",
+          "price_pkr": 599
+        }
+      ],
+      "source_urls": [
+        "https://wok-guys.com/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official site: Call or WhatsApp 0371 2446373; delivery all Karachi till 2am, from Rs 200."
+    },
+    {
+      "name": "Bhook Station",
+      "city": "Karachi",
+      "area": "Soldier Bazar No. 2 (delivery: PECHS, Bahadurabad, Tariq Road, Gulshan, North Nazimabad waghera)",
+      "cuisine": "Fast Food, Pizza, Burgers, Broast, Pasta, Rolls",
+      "whatsapp": "923111100769",
+      "phone": "+923111100769",
+      "delivery_fee": "Rs 100-200 area ke hisab se; Rs 1,500+ orders par free",
+      "menu": [
+        {
+          "item": "Classic Bhook Zinger",
+          "price_pkr": 379
+        },
+        {
+          "item": "Cheese Overload Zinger",
+          "price_pkr": 469
+        },
+        {
+          "item": "Classic Single Smash",
+          "price_pkr": 549
+        },
+        {
+          "item": "Classic Broast",
+          "price_pkr": 469
+        },
+        {
+          "item": "Creamy Tikka Supreme Pizza",
+          "price_pkr": 469
+        },
+        {
+          "item": "Chicken Mayo Roll",
+          "price_pkr": 189
+        },
+        {
+          "item": "Triple-Decker Club Sandwich",
+          "price_pkr": 469
+        },
+        {
+          "item": "Creamy Mushroom Alfredo Pasta",
+          "price_pkr": 549
+        }
+      ],
+      "source_urls": [
+        "http://bhookstation.pk"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official site par number +923-111-100-769 (Call/WhatsApp) is format mein likha hai; international format mein +92 311 1100769 banta hai — app mein lagane se pehle digit grouping restaurant se confirm karna behtar hai."
+    },
+    {
+      "name": "Brooky Treats",
+      "city": "Karachi",
+      "area": "Gulshan-e-Iqbal Block 3",
+      "cuisine": "Bakery / Brownies (cloud kitchen)",
+      "whatsapp": "923282198558",
+      "phone": "+923282198558",
+      "delivery_fee": "Rs 250 (within 5km: Gulshan/Johar/Bahadurabad); Rs 350 (5.1-10km: PECHS/North Nazimabad); Rs 450 (10.1-20km: DHA/Clifton); Rs 550 (20km+); self-pickup free",
+      "menu": [
+        {
+          "item": "Signature Fudge Brownie — Single",
+          "price_pkr": 200
+        },
+        {
+          "item": "Signature Fudge Brownie — Box of 2",
+          "price_pkr": 400
+        },
+        {
+          "item": "Signature Fudge Brownie — Box of 4",
+          "price_pkr": 800
+        },
+        {
+          "item": "Signature Fudge Brownie — Box of 6",
+          "price_pkr": 1000
+        },
+        {
+          "item": "Signature Fudge Brownie — Box of 9",
+          "price_pkr": 1500
+        },
+        {
+          "item": "Brooky Bites 8 pcs",
+          "price_pkr": 450
+        },
+        {
+          "item": "Brooky Bites 16 pcs",
+          "price_pkr": 850
+        },
+        {
+          "item": "Crunchy Peanut Butter Swirl — Single",
+          "price_pkr": 230
+        },
+        {
+          "item": "Oreo Crunch Fudge — Single",
+          "price_pkr": 230
+        },
+        {
+          "item": "The Hybrid Duo",
+          "price_pkr": 1750
+        }
+      ],
+      "source_urls": [
+        "http://brookytreats.com/llms.txt",
+        "https://brookytreats.com/links"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official website par Official WhatsApp +92 328 2198558 wazeh. Scheduled delivery, 2pm cut-off same-day ke liye."
+    },
+    {
+      "name": "Meezan Pakwan Pulao & Biryani",
+      "city": "Karachi",
+      "area": "Gulistan-e-Johar Block 5 (Branch 2: Gulzar-e-Hijri Scheme 33)",
+      "cuisine": "Pakistani, Biryani, Pulao, BBQ",
+      "whatsapp": "923211965003",
+      "phone": "+923211965003",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Chicken Biryani",
+          "price_pkr": 180
+        },
+        {
+          "item": "Beef Biryani",
+          "price_pkr": 220
+        },
+        {
+          "item": "Beef Pulao",
+          "price_pkr": 220
+        },
+        {
+          "item": "Sada Biryani / Pulao",
+          "price_pkr": 120
+        },
+        {
+          "item": "Chana Pulao",
+          "price_pkr": 100
+        },
+        {
+          "item": "Beef Qorma",
+          "price_pkr": 350
+        },
+        {
+          "item": "Special Daal",
+          "price_pkr": 170
+        },
+        {
+          "item": "Chicken Tikka Leg",
+          "price_pkr": 400
+        },
+        {
+          "item": "Raita",
+          "price_pkr": 80
+        },
+        {
+          "item": "Salad",
+          "price_pkr": 80
+        }
+      ],
+      "source_urls": [
+        "https://meezanpakwan.com/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official site: order 0321 1965003 par WhatsApp bhejein. Delivery charges restaurant confirm karta hai (fixed fee public nahi)."
+    },
+    {
+      "name": "Tonto",
+      "city": "Karachi",
+      "area": "Gulshan-e-Maymar, Sector Z",
+      "cuisine": "Burgers, Steak, Pasta, Chinese, Coffee",
+      "whatsapp": "923363539769",
+      "phone": "+923131686686",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Chicken Burger",
+          "price_pkr": 650
+        },
+        {
+          "item": "Zinger Burger",
+          "price_pkr": 790
+        },
+        {
+          "item": "Tonto Smashed (Beef Burger)",
+          "price_pkr": 990
+        },
+        {
+          "item": "Chimichurri Steak",
+          "price_pkr": 1690
+        },
+        {
+          "item": "Creamy Pasta",
+          "price_pkr": 1390
+        },
+        {
+          "item": "Chicken Wrap",
+          "price_pkr": 690
+        },
+        {
+          "item": "Loaded Fries",
+          "price_pkr": 690
+        },
+        {
+          "item": "Corn Soup",
+          "price_pkr": 390
+        }
+      ],
+      "source_urls": [
+        "https://tonto.pk/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "CAUTION: official site ke contact section mein 'Phone and WhatsApp coming soon' bhi likha hai, lekin FAQ mein wazeh hai: WhatsApp 0336-3539769, call 0313-1686686. Delivery fee public nahi; takeaway counter par hai — delivery confirm kiye baghair app mein delivery promise na karein."
+    },
+    {
+      "name": "Zaitoon Restaurant & Grills",
+      "city": "Karachi",
+      "area": "Gulshan-e-Hadeed Phase-2 Extension, Main National Highway",
+      "cuisine": "Barbecue, Grill, Burgers, Pakistani, Fast Food",
+      "whatsapp": "923062939049",
+      "phone": "+923062939049",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Zinger Burger",
+          "price_pkr": 590
+        },
+        {
+          "item": "Chicken Broast Quarter",
+          "price_pkr": 590
+        },
+        {
+          "item": "Chicken Club Sandwich",
+          "price_pkr": 590
+        },
+        {
+          "item": "Zaitoon Special Steak",
+          "price_pkr": 1280
+        },
+        {
+          "item": "Chicken Fried Rice",
+          "price_pkr": 595
+        },
+        {
+          "item": "Masala Fries",
+          "price_pkr": 290
+        },
+        {
+          "item": "Anda Chola",
+          "price_pkr": 360
+        },
+        {
+          "item": "Aalu Paratha",
+          "price_pkr": 220
+        }
+      ],
+      "source_urls": [
+        "http://www.zaitoongrills.com/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "CAUTION: official site khud 'Live Trial & Construction Mode' kehta hai; WhatsApp Order 0306 2939049 site par wazeh hai. Delivery fee public nahi mili."
+    },
+    {
+      "name": "Sana's Kitchen",
+      "city": "Karachi",
+      "area": "Bahadurabad (near Bahadurabad Chowrangi, opposite Rabi Arcade)",
+      "cuisine": "Home-style Pakistani",
+      "whatsapp": "923111040413",
+      "phone": "+923111040413",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Daal Chana",
+          "price_pkr": 250
+        },
+        {
+          "item": "Chicken Biryani",
+          "price_pkr": 300
+        },
+        {
+          "item": "Chicken Pulao",
+          "price_pkr": 300
+        },
+        {
+          "item": "Hyderabadi Beef Biryani",
+          "price_pkr": 400
+        },
+        {
+          "item": "Chicken Karahi",
+          "price_pkr": 350
+        },
+        {
+          "item": "Chicken Nihari",
+          "price_pkr": 350
+        },
+        {
+          "item": "Chicken Qorma",
+          "price_pkr": 300
+        },
+        {
+          "item": "Shami Kabab Chicken",
+          "price_pkr": 50
+        },
+        {
+          "item": "Kheer",
+          "price_pkr": 150
+        },
+        {
+          "item": "Chapati",
+          "price_pkr": 25
+        }
+      ],
+      "source_urls": [
+        "https://www.facebook.com/babs.saami/posts/pfbid0GwZZfuLMLRfiPBzRUpV1hKA6fUu5BGJGJHQouSdpHE2EtPq5kvTcZAxaAvXnFdmel",
+        "https://www.instagram.com/p/Df077ysoUcy/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official social menu post (2026-10-31) par WhatsApp 0311-1040413 aur prices wazeh. Note: delivery charges customer pay karega, amount public nahi. Home kitchen hai, restaurant nahi."
+    },
+    {
+      "name": "The Next Bite - Burgers & Beyond",
+      "city": "Karachi",
+      "area": "North Nazimabad (delivery North Nazimabad only)",
+      "cuisine": "Burgers, Fast Food",
+      "whatsapp": "923312583013",
+      "phone": "+923312583013",
+      "delivery_fee": null,
+      "menu": [
+        {
+          "item": "Crispy Chicken Nuggets",
+          "price_pkr": 530
+        },
+        {
+          "item": "Golden Fries",
+          "price_pkr": 300
+        },
+        {
+          "item": "Crumb Crunch Burger",
+          "price_pkr": 380
+        },
+        {
+          "item": "Zing Crunch Burger",
+          "price_pkr": 450
+        },
+        {
+          "item": "Zing Overload Burger",
+          "price_pkr": 650
+        },
+        {
+          "item": "Pepsi",
+          "price_pkr": 100
+        },
+        {
+          "item": "Dynamite Dip",
+          "price_pkr": 70
+        },
+        {
+          "item": "Cheese Slice Add-on",
+          "price_pkr": 50
+        }
+      ],
+      "source_urls": [
+        "https://www.instagram.com/p/DgXeZdfNXq0/"
+      ],
+      "verified_date": "2026-12-13",
+      "status": "verified",
+      "notes": "Official Instagram menu post (2026-11-30) par WhatsApp 0331-2583013 wazeh; delivery charges apply, amount public nahi. Chhota/new brand hai."
+    }
+  ]
+}
