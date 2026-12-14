@@ -1,0 +1,589 @@
+[
+  {
+    "name": "Dishoom Covent Garden",
+    "country": "UK",
+    "city": "London",
+    "area": "Covent Garden, 12 Upper St. Martin's Lane WC2H 9FB",
+    "cuisine": "Indian / Bombay cafe",
+    "contact_type": "phone",
+    "contact": "020 7420 9320",
+    "halal": true,
+    "halal_note": "Official Dishoom halal-friendly page for Covent Garden says it offers a selection of halal dishes; not stated as fully halal.",
+    "menu": [
+      {
+        "name": "Papad Basket",
+        "price_gbp": 5.5
+      },
+      {
+        "name": "Vada Pau",
+        "price_gbp": 7.5
+      },
+      {
+        "name": "Vegetable Samosas",
+        "price_gbp": 7.9
+      },
+      {
+        "name": "Dishoom House Chaat",
+        "price_gbp": 10.9
+      },
+      {
+        "name": "Murgh Malai",
+        "price_gbp": 15.5
+      },
+      {
+        "name": "Chicken Ruby",
+        "price_gbp": 18.9
+      },
+      {
+        "name": "Lamb Biryani",
+        "price_gbp": 21.5
+      },
+      {
+        "name": "Plain Naan",
+        "price_gbp": 4.9
+      }
+    ],
+    "source_urls": [
+      "https://www.dishoom.com/menu/all-day-main/?dishType=vegan",
+      "https://www.dishoom.com/locations/",
+      "https://www.dishoom.com/covent-garden/halal-restaurant-covent-garden/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "London ka bohat mashhoor Bombay-style cafe; official site par multiple London locations aur halal-friendly page hai (source: Dishoom official site)."
+  },
+  {
+    "name": "Hawksmoor Borough",
+    "country": "UK",
+    "city": "London",
+    "area": "Borough / London Bridge, 16 Winchester Walk SE1 9AQ",
+    "cuisine": "Steakhouse / British",
+    "contact_type": "phone",
+    "contact": "020 7234 9940",
+    "halal": null,
+    "halal_note": "Official menu/location pages checked; no clear halal statement found.",
+    "menu": [
+      {
+        "name": "Charcoal-roasted Scallops",
+        "price_gbp": 21.5
+      },
+      {
+        "name": "Hawksmoor Smoked Salmon",
+        "price_gbp": 16
+      },
+      {
+        "name": "Hawksmoor Caesar Salad",
+        "price_gbp": 11
+      },
+      {
+        "name": "Charcoal-roasted Hake",
+        "price_gbp": 21
+      },
+      {
+        "name": "Cast-iron Fillet Steak",
+        "price_gbp": 39
+      },
+      {
+        "name": "Sirloin (350g)",
+        "price_gbp": 44
+      },
+      {
+        "name": "Rib-eye",
+        "price_gbp": 45
+      },
+      {
+        "name": "Hawksmoor Caesar (side)",
+        "price_gbp": 7
+      }
+    ],
+    "source_urls": [
+      "https://thehawksmoor.com/locations/borough/food/menu/",
+      "https://thehawksmoor.com/locations/borough/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Award-winning steak restaurant ke tor par mashhoor; official site ise award-winning steak/seafood kehta hai (source: Hawksmoor official site)."
+  },
+  {
+    "name": "Padella Shoreditch",
+    "country": "UK",
+    "city": "London",
+    "area": "Shoreditch, 1 Phipp Street EC2A 4PS",
+    "cuisine": "Italian / fresh pasta",
+    "contact_type": "website",
+    "contact": "https://www.padella.co/shoreditch/",
+    "halal": null,
+    "halal_note": "Official menu/location pages checked; no clear halal statement found.",
+    "menu": [
+      {
+        "name": "Nocellara olives",
+        "price_gbp": 4
+      },
+      {
+        "name": "Sourdough with Le Ferre olive oil",
+        "price_gbp": 5.5
+      },
+      {
+        "name": "Burrata with Le Ferre olive oil",
+        "price_gbp": 9.5
+      },
+      {
+        "name": "Tagliarini with dried chilli, garlic & pangrattato",
+        "price_gbp": 9.5
+      },
+      {
+        "name": "Pici cacio & pepe",
+        "price_gbp": 13.5
+      },
+      {
+        "name": "Pappardelle with 8 hours Hereford beef shin ragu",
+        "price_gbp": 16.5
+      },
+      {
+        "name": "Tiramisu",
+        "price_gbp": 8.5
+      }
+    ],
+    "source_urls": [
+      "https://www.padella.co/",
+      "https://www.padella.co/shoreditch/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "London ki pioneering fresh pasta jagah; official careers/site ke mutabiq Borough Market 2016 se mashhoor aur ab Shoreditch/Soho bhi (source: Padella official site)."
+  },
+  {
+    "name": "Flat Iron Piccadilly",
+    "country": "UK",
+    "city": "London",
+    "area": "Piccadilly / Soho, 21 Denman St W1D 7HS",
+    "cuisine": "Steakhouse",
+    "contact_type": "website",
+    "contact": "https://flatironsteak.co.uk/restaurant/piccadilly/",
+    "halal": false,
+    "halal_note": "Official FAQ says: Our beef is not halal.",
+    "menu": [
+      {
+        "name": "Smashed Onion Double Cheeseburger",
+        "price_gbp": 14
+      },
+      {
+        "name": "35 Day Aged Ribeye",
+        "price_gbp": 20
+      },
+      {
+        "name": "Wagyu Steak of the Day",
+        "price_gbp": 24
+      },
+      {
+        "name": "Homemade Beef Dripping Chips",
+        "price_gbp": 4.5
+      },
+      {
+        "name": "Crispy Bone Marrow Garlic Mash",
+        "price_gbp": 5
+      },
+      {
+        "name": "Creamed Spinach",
+        "price_gbp": 4.5
+      },
+      {
+        "name": "Green Salad",
+        "price_gbp": 3.5
+      },
+      {
+        "name": "Truffled Macaroni Cheese",
+        "price_gbp": 5.5
+      }
+    ],
+    "source_urls": [
+      "https://flatironsteak.co.uk/menu/",
+      "https://flatironsteak.co.uk/restaurant/piccadilly/",
+      "https://flatironsteak.co.uk/faqs/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Affordable steak ke liye bohat popular London chain; official about page 2012 Soho start aur kai London locations batata hai (source: Flat Iron official site)."
+  },
+  {
+    "name": "Tayyabs",
+    "country": "UK",
+    "city": "London",
+    "area": "Whitechapel, 83-89 Fieldgate Street E1 1JU",
+    "cuisine": "Punjabi / Pakistani",
+    "contact_type": "phone",
+    "contact": "020 7247 9543",
+    "halal": null,
+    "halal_note": "Official homepage checked; no clear halal statement found on official site in this check, is liye null rakha.",
+    "menu": [],
+    "source_urls": [
+      "https://tayyabs.co.uk/",
+      "https://tayyabs.co.uk/wp-content/uploads/2026/11/Tayyabs-Menu.pdf"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "1972 se Whitechapel institution, famous sizzling lamb chops (source: Tayyabs official site). Official menu PDF text extract nahi hua, is liye prices nahi likhe aur status partial hai."
+  },
+  {
+    "name": "Rudy's Pizza Portland Street",
+    "country": "UK",
+    "city": "Manchester",
+    "area": "City Centre, 30 Portland Street M1 4GS",
+    "cuisine": "Neapolitan pizza / Italian",
+    "contact_type": "phone",
+    "contact": "0161 532 2922",
+    "halal": null,
+    "halal_note": "Official collection menu lists a Halal Double Pepperoni pizza, but no general halal statement for the whole restaurant found; is liye null.",
+    "menu": [
+      {
+        "name": "Margherita",
+        "price_gbp": 9.9
+      },
+      {
+        "name": "Marinara",
+        "price_gbp": 8.9
+      },
+      {
+        "name": "Doppia Mozzarella",
+        "price_gbp": 13.9
+      },
+      {
+        "name": "Carni",
+        "price_gbp": 14.5
+      },
+      {
+        "name": "Portobello",
+        "price_gbp": 12.9
+      },
+      {
+        "name": "Triple Pepperoni",
+        "price_gbp": 15.5
+      },
+      {
+        "name": "Halal Double Pepperoni",
+        "price_gbp": 14.9
+      }
+    ],
+    "source_urls": [
+      "https://www.rudyspizza.co.uk/location/portland-street/",
+      "https://collect.rudyspizza.co.uk/pickup/68272fc2a49d51663950415a"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Manchester se shuru hone wali mashhoor Neapolitan pizza chain; official site 2015 Ancoats start aur 40+ pizzerias batata hai (source: Rudy's official site)."
+  },
+  {
+    "name": "Bundobust Manchester Piccadilly",
+    "country": "UK",
+    "city": "Manchester",
+    "area": "Piccadilly, 61 Piccadilly M1 2AG",
+    "cuisine": "Indian street food (vegetarian)",
+    "contact_type": "phone",
+    "contact": "0161 359 6757",
+    "halal": null,
+    "halal_note": "Official menu/location pages checked; no clear halal statement found (menu zyada tar vegetarian hai).",
+    "menu": [
+      {
+        "name": "Masala Makai Ribs",
+        "price_gbp": 6.5
+      },
+      {
+        "name": "Dhokla Chaat",
+        "price_gbp": 6.5
+      },
+      {
+        "name": "Bundo Chaat",
+        "price_gbp": 6.75
+      },
+      {
+        "name": "Bean Kachumber",
+        "price_gbp": 6
+      },
+      {
+        "name": "Galouti Kebab",
+        "price_gbp": 8.5
+      },
+      {
+        "name": "Festive Dhal & Rice",
+        "price_gbp": 7.75
+      },
+      {
+        "name": "Combo for 2",
+        "price_gbp": 38.5
+      }
+    ],
+    "source_urls": [
+      "https://bundobust.com/menu/",
+      "https://bundobust.com/locations/manchester/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Indian street food + craft beer ke liye mashhoor; official history page Manchester Piccadilly 2016 aur Jay Rayner glowing review ka zikr karta hai (source: Bundobust official site). Menu festive official menu se hai."
+  },
+  {
+    "name": "El Gato Negro Tapas Manchester",
+    "country": "UK",
+    "city": "Manchester",
+    "area": "King Street, 52 King Street M2 4LY",
+    "cuisine": "Spanish tapas",
+    "contact_type": "phone",
+    "contact": "0161 6948585",
+    "halal": null,
+    "halal_note": "Official about/menu pages checked; no clear halal statement found.",
+    "menu": [
+      {
+        "name": "Padron Peppers",
+        "price_gbp": 7
+      },
+      {
+        "name": "Mixed Olives",
+        "price_gbp": 6
+      },
+      {
+        "name": "Catalan Bread",
+        "price_gbp": 7
+      },
+      {
+        "name": "Jamon Serrano",
+        "price_gbp": 8.5
+      },
+      {
+        "name": "Chorizo Iberico",
+        "price_gbp": 9
+      },
+      {
+        "name": "Salt Cod Croquetas",
+        "price_gbp": 10.5
+      },
+      {
+        "name": "Meatballs",
+        "price_gbp": 10.5
+      },
+      {
+        "name": "Chargrilled Harissa Chicken",
+        "price_gbp": 12
+      }
+    ],
+    "source_urls": [
+      "https://www.elgatonegrotapas.com/wp-content/uploads/2025/09/MHDL-El-Gato-Negro_SS2025-Menu-_Manchester_A4_Print.pdf",
+      "https://www.elgatonegrotapas.com/about/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Michelin Bib Gourmand wali mashhoor tapas jagah; official about page 2019 Bib Gourmand third year running ka zikr karta hai (source: El Gato Negro official site)."
+  },
+  {
+    "name": "Mowgli Street Food Manchester",
+    "country": "UK",
+    "city": "Manchester",
+    "area": "Corn Exchange, Exchange Square M4 3TR",
+    "cuisine": "Indian street food",
+    "contact_type": "phone",
+    "contact": "0161 832 0566",
+    "halal": null,
+    "halal_note": "Official restaurant/events pages checked; no clear halal statement found.",
+    "menu": [
+      {
+        "name": "Feasting Menu (per person)",
+        "price_gbp": 40
+      },
+      {
+        "name": "The Grand Table (per person)",
+        "price_gbp": 55
+      }
+    ],
+    "source_urls": [
+      "https://mowglistreetfood.com/restaurants/manchester/",
+      "https://mowglistreetfood.com/wp-content/uploads/2026/06/Mowgli-Events-Brochure_Manchester_v3-1.pdf"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Corn Exchange mein popular Indian street food; official site Manchester ko second restaurant aur signature swing seats ke saath batata hai (source: Mowgli official site). Official food-item prices is check mein nahi mile, sirf set-menu prices mile, is liye partial."
+  },
+  {
+    "name": "Asha's Birmingham",
+    "country": "UK",
+    "city": "Birmingham",
+    "area": "City Centre, 12-22 Newhall Street B3 3AS",
+    "cuisine": "Indian",
+    "contact_type": "phone",
+    "contact": "0121 200 2767",
+    "halal": null,
+    "halal_note": "Official contact/menu pages checked; no clear halal statement found on official site in this check.",
+    "menu": [
+      {
+        "name": "Punjabi Fried Chicken (Society menu)",
+        "price_gbp": 9.75
+      },
+      {
+        "name": "Chilli Chicken (Society menu)",
+        "price_gbp": 9.75
+      },
+      {
+        "name": "Fish Pakora (Society menu)",
+        "price_gbp": 9.75
+      },
+      {
+        "name": "Samosa Chaat (Society menu)",
+        "price_gbp": 7.75
+      },
+      {
+        "name": "Chicken Tikka Masala & Pulao Rice (Society menu)",
+        "price_gbp": 14.75
+      },
+      {
+        "name": "Lamb Biryani (Society menu)",
+        "price_gbp": 13.75
+      },
+      {
+        "name": "Chole Bhature (Society menu)",
+        "price_gbp": 12.75
+      },
+      {
+        "name": "Chicken Paratha Roll (Society menu)",
+        "price_gbp": 12.75
+      }
+    ],
+    "source_urls": [
+      "https://www.ashasbirmingham.co.uk/contact/",
+      "https://www.ashasbirmingham.co.uk/wp-content/uploads/2026/09/New-Society-menu.pdf.pdf",
+      "https://www.ashasbirmingham.co.uk/society/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Asha Bhosle ke naam se mashhoor multi-award-winning Indian restaurant (source: Asha's official Society page). Note: prices official Society street-food menu se hain, flagship Newhall Street a la carte se nahi."
+  },
+  {
+    "name": "Lasan",
+    "country": "UK",
+    "city": "Birmingham",
+    "area": "Jewellery Quarter / St Paul's Square",
+    "cuisine": "Indian",
+    "contact_type": "website",
+    "contact": "https://lasan.co.uk/book-now/",
+    "halal": null,
+    "halal_note": "Official menu/home pages checked; no clear halal statement found.",
+    "menu": [
+      {
+        "name": "Pakora Selection",
+        "price_gbp": 8
+      },
+      {
+        "name": "Samosa Chaat",
+        "price_gbp": 9
+      },
+      {
+        "name": "Beetroot Chicken",
+        "price_gbp": 10
+      },
+      {
+        "name": "Sarson King Prawn",
+        "price_gbp": 15
+      },
+      {
+        "name": "Sikandari Lamb",
+        "price_gbp": 30
+      },
+      {
+        "name": "Goat Biryani",
+        "price_gbp": 26
+      },
+      {
+        "name": "Old Delhi Butter Chicken",
+        "price_gbp": 22
+      },
+      {
+        "name": "Bombay Mess",
+        "price_gbp": 8
+      }
+    ],
+    "source_urls": [
+      "https://lasan.co.uk/menu/food/",
+      "https://lasan.co.uk/",
+      "https://lasan.co.uk/book-now/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Birmingham ki Indian icon; Gordon Ramsay Best UK Local Restaurant winner (source: Lasan official site)."
+  },
+  {
+    "name": "Tattu Birmingham",
+    "country": "UK",
+    "city": "Birmingham",
+    "area": "City Centre, 18 Barwick St B3 2NT",
+    "cuisine": "Modern Chinese / Pan-Asian",
+    "contact_type": "phone",
+    "contact": "0121 236 5556",
+    "halal": null,
+    "halal_note": "Official Birmingham brochure/pages checked; no clear halal statement found.",
+    "menu": [
+      {
+        "name": "Surf & Turf Shumai (canape)",
+        "price_gbp": 4
+      },
+      {
+        "name": "Pan Seared Pork Dumpling (canape)",
+        "price_gbp": 4
+      },
+      {
+        "name": "Aromatic Duck Spring Rolls (canape)",
+        "price_gbp": 3
+      },
+      {
+        "name": "Spicy Sesame Tuna Tartare (canape)",
+        "price_gbp": 5
+      },
+      {
+        "name": "Szechuan Rock Shrimp (canape)",
+        "price_gbp": 4.5
+      },
+      {
+        "name": "X.O. Scallop Skewers (canape)",
+        "price_gbp": 9
+      },
+      {
+        "name": "Modern Sharing sample menu (per person, from)",
+        "price_gbp": 76
+      }
+    ],
+    "source_urls": [
+      "https://tattu.co.uk/wp-content/uploads/2026/10/Birmingham-XMAS-event-brochure-2026-DIGITAL.pdf",
+      "https://tattu.co.uk/birmingham/new-years-eve-at-tattu-birmingham/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "verified",
+    "notes": "Contemporary Chinese dining ke liye mashhoor premium jagah (source: Tattu official Birmingham brochure). Note: prices official Birmingham group/canape brochure se hain, roz-marra a la carte prices alag ho sakte hain."
+  },
+  {
+    "name": "Adam's Restaurant",
+    "country": "UK",
+    "city": "Birmingham",
+    "area": "City Centre, 16 Waterloo Street B2 5UG",
+    "cuisine": "Modern British fine dining",
+    "contact_type": "phone",
+    "contact": "0121 643 3745",
+    "halal": null,
+    "halal_note": "Official gifts page checked; no clear halal statement found.",
+    "menu": [
+      {
+        "name": "5 Course Tasting Menu (gift, from)",
+        "price_gbp": 115
+      },
+      {
+        "name": "7 Course Tasting Menu for Two (gift)",
+        "price_gbp": 290
+      },
+      {
+        "name": "Chef's Table Tasting Menu (gift, from)",
+        "price_gbp": 165
+      }
+    ],
+    "source_urls": [
+      "https://www.adamsrestaurant.co.uk/gifts",
+      "https://www.adamsrestaurant.co.uk/gifts/product/5-course-tasting-menu/"
+    ],
+    "verified_date": "2026-12-13",
+    "status": "partial",
+    "notes": "Michelin-starred Birmingham fine dining (source: Adam's official gifts page title 'Michelin starred dining'). Official a la carte item prices is check mein nahi mile, sirf tasting gift prices mile, is liye partial."
+  }
+]
