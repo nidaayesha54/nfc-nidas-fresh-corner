@@ -1,0 +1,655 @@
+[
+ {
+  "area": "Madison Square Park, 23rd Street and Madison Ave",
+  "city": "New York",
+  "contact": "https://www.shakeshack.com/location/madison-square-park-ny",
+  "contact_type": "website",
+  "country": "USA",
+  "cuisine": "American burgers, chicken, hot dogs and frozen custard",
+  "halal": null,
+  "halal_note": "Official pages checked do not state halal certification/status.",
+  "menu": [],
+  "name": "Shake Shack",
+  "notes": "Famous as the original Madison Square Park Shack that grew from a hot dog cart; partial because official public pages checked did not expose 6+ item-specific menu prices (only promo price ranges), so no prices were invented.",
+  "source_urls": [
+   "https://www.shakeshack.com/location/madison-square-park-ny",
+   "https://shakeshack.com/blog/our-food/2026-national-burger-month-deals"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "Old Town Alexandria, 725 King Street",
+  "city": "Alexandria",
+  "contact": "703-549-7991",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "American burgers, hot dogs, fries and milkshakes",
+  "halal": null,
+  "halal_note": "Official pages checked do not state halal certification/status.",
+  "menu": [
+   {
+    "name": "Hamburger",
+    "price_usd": 10.99
+   },
+   {
+    "name": "Little Hamburger",
+    "price_usd": 7.99
+   },
+   {
+    "name": "Cheeseburger",
+    "price_usd": 12.49
+   },
+   {
+    "name": "Little Cheeseburger",
+    "price_usd": 9.49
+   },
+   {
+    "name": "Bacon Burger",
+    "price_usd": 12.79
+   },
+   {
+    "name": "Bacon Cheeseburger",
+    "price_usd": 13.99
+   },
+   {
+    "name": "Regular Fries",
+    "price_usd": 7.49
+   },
+   {
+    "name": "Milkshake",
+    "price_usd": 7.49
+   }
+  ],
+  "name": "Five Guys",
+  "notes": "Famous for customizable fresh-ground burgers, hand-cut fries cooked in peanut oil, and free peanuts; prices are from the official King Street online-order menu and may vary by location.",
+  "source_urls": [
+   "https://restaurants.fiveguys.com/725-king-street",
+   "https://order.fiveguys.com/location/king-street/menu/fries"
+  ],
+  "status": "verified",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "13850 Francisquito Ave",
+  "city": "Baldwin Park",
+  "contact": "1-800-786-1000",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "American burgers, fries and shakes",
+  "halal": null,
+  "halal_note": "Official pages checked do not state halal certification/status.",
+  "menu": [],
+  "name": "In-N-Out Burger",
+  "notes": "Famous West Coast family-owned chain since 1948 for its simple made-to-order burgers, fries and shakes; partial because the official public menu page checked lists items without prices, so no prices were invented.",
+  "source_urls": [
+   "https://www.in-n-out.com/menu",
+   "https://www.in-n-out.com/contact/press",
+   "https://locations.in-n-out.com/"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "Ponce De Leon, 777 Ponce De Leon Ave NE",
+  "city": "Atlanta",
+  "contact": "(404) 474-7630",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "American chicken sandwiches and chicken",
+  "halal": null,
+  "halal_note": "Official pages checked do not state halal certification/status.",
+  "menu": [],
+  "name": "Chick-fil-A",
+  "notes": "Famous for the original Chick-fil-A Chicken Sandwich and waffle potato fries; partial because official pages state prices vary by location and require starting an order to view prices, so no prices were invented.",
+  "source_urls": [
+   "https://www.chick-fil-a.com/locations/ga/ponce-de-leon",
+   "https://www.chick-fil-a.com/catering"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "202 W. Lee Dr",
+  "city": "Baton Rouge",
+  "contact": "(225) 769-0750",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "Chicken fingers, crinkle-cut fries, Texas Toast and Cane's Sauce",
+  "halal": null,
+  "halal_note": "Official pages checked do not state halal certification/status.",
+  "menu": [
+   {
+    "name": "Sandwich",
+    "price_usd": 7.79
+   },
+   {
+    "name": "Chicken Finger",
+    "price_usd": 1.99
+   },
+   {
+    "name": "25-Finger Tailgate",
+    "price_usd": 41.99
+   },
+   {
+    "name": "50-Finger Tailgate",
+    "price_usd": 79.99
+   },
+   {
+    "name": "75-Finger Tailgate",
+    "price_usd": 118.99
+   },
+   {
+    "name": "100-Finger Tailgate",
+    "price_usd": 142.99
+   },
+   {
+    "name": "200-Finger Tailgate",
+    "price_usd": 281.98
+   }
+  ],
+  "name": "Raising Cane's",
+  "notes": "Famous for its focused 'One Love' chicken-finger meals and Cane's Sauce, started in Baton Rouge in 1996; menu prices shown are from the official catering menu for this location (Tailgates are group/catering sizes), not core combo prices.",
+  "source_urls": [
+   "https://catering.raisingcanes.com/menu/raising-canes-2",
+   "https://locations.raisingcanes.com/la/baton-rouge"
+  ],
+  "status": "verified",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "Chimney Rock & Val Verde, 2820 CHIMNEY ROCK RD",
+  "city": "Houston",
+  "contact": "(713) 783-6933",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "American burgers, chicken sandwiches, breakfast and shakes",
+  "halal": null,
+  "halal_note": "Official pages checked do not state halal certification/status.",
+  "menu": [
+   {
+    "name": "Big Ranch Wrap",
+    "price_usd": 3.0
+   },
+   {
+    "name": "Bacon & Cheese Whataburger Jr. (More for $4)",
+    "price_usd": 4.0
+   },
+   {
+    "name": "Whataburger Patty Melt Jr. (More for $4)",
+    "price_usd": 4.0
+   },
+   {
+    "name": "Honey BBQ Chicken Strip Sandwich Jr. (More for $4)",
+    "price_usd": 4.0
+   },
+   {
+    "name": "Buffalo Ranch Chicken Strip Sandwich Jr. (More for $4)",
+    "price_usd": 4.0
+   },
+   {
+    "name": "Bacon Blaze Jalapeno Double",
+    "price_usd": 9.99
+   },
+   {
+    "name": "Jr. Bacon Blaze Jalapeno Double",
+    "price_usd": 7.99
+   },
+   {
+    "name": "Bacon Blaze Chicken",
+    "price_usd": 7.99
+   }
+  ],
+  "name": "Whataburger",
+  "notes": "Famous Texas-born chain serving made-to-order customizable burgers 24/7 since 1950; menu prices are official value-menu and limited-time starting prices (official site says prices vary by location), not the core Whataburger #1 price.",
+  "source_urls": [
+   "https://locations.whataburger.com/tx/houston/2820-chimney-rock-rd.html",
+   "https://stories.whataburger.com/value-more-for-4/",
+   "https://stories.whataburger.com/new-whatadeal-menu/",
+   "https://stories.whataburger.com/holidays-four-limited-time-favorites-2026/"
+  ],
+  "status": "verified",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "name": "The Cheesecake Factory",
+  "country": "USA",
+  "city": "Sugar Land, TX",
+  "area": "First Colony Mall, 16535 SW Freeway #2000",
+  "cuisine": "American casual dining",
+  "contact_type": "phone",
+  "contact": "+1 281-313-9500",
+  "halal": null,
+  "halal_note": "Halal not stated on official pages checked",
+  "menu": [
+   {
+    "name": "Pickle Fries",
+    "price_usd": 7.5
+   },
+   {
+    "name": "Asian Chicken Nachos",
+    "price_usd": 7.95
+   },
+   {
+    "name": "Parmesan Truffle Fries",
+    "price_usd": 9.95
+   },
+   {
+    "name": "Chicken Katsu",
+    "price_usd": 15.5
+   },
+   {
+    "name": "Mediterranean Bowl",
+    "price_usd": 16.95
+   },
+   {
+    "name": "Southern Fried Chicken",
+    "price_usd": 17.95
+   },
+   {
+    "name": "Teriyaki Salmon",
+    "price_usd": 19.95
+   },
+   {
+    "name": "Asian Tenderloin",
+    "price_usd": 19.95
+   }
+  ],
+  "source_urls": [
+   "https://menu.thecheesecakefactory.com/tx/sugar-land-64/special-menu",
+   "https://locations.thecheesecakefactory.com/tx/sugar-land-64.html"
+  ],
+  "status": "verified",
+  "verified_date": "2026-12-13",
+  "notes": "Famous for 250+ scratch-made dishes and 30+ legendary cheesecakes (official location page)."
+ },
+ {
+  "name": "Olive Garden",
+  "country": "USA",
+  "city": "Orlando, FL",
+  "area": "Florida Mall, 1555 Sand Lake Road",
+  "cuisine": "Italian-American",
+  "contact_type": "phone",
+  "contact": "(407) 851-0344",
+  "halal": null,
+  "halal_note": "Halal not stated on official pages checked",
+  "menu": [
+   {
+    "name": "Chicken Alfredo",
+    "price_usd": 20.99
+   },
+   {
+    "name": "Chicken Parmigiana",
+    "price_usd": 20.79
+   },
+   {
+    "name": "Tour of Italy",
+    "price_usd": 22.99
+   },
+   {
+    "name": "Lasagna Classico",
+    "price_usd": 19.29
+   },
+   {
+    "name": "Spaghetti with Meat Sauce",
+    "price_usd": 13.99
+   },
+   {
+    "name": "Fettuccine Alfredo (V)",
+    "price_usd": 16.79
+   },
+   {
+    "name": "Five Cheese Ziti al Forno",
+    "price_usd": 18.49
+   },
+   {
+    "name": "Herb-Grilled Salmon",
+    "price_usd": 21.99
+   }
+  ],
+  "source_urls": [
+   "https://dev.olivegarden.com/menu/classic-entrees?hideDeliveryModal=true&switchToPickup=true",
+   "https://www.olivegarden.com/locations/fl/orlando/orlando-florida-mall/1084"
+  ],
+  "status": "verified",
+  "verified_date": "2026-12-13",
+  "notes": "Famous for Italian-American classics with never-ending soup/salad and breadsticks; menu prices from official olivegarden.com menu page (dev subdomain as indexed), location phone from official location page."
+ },
+ {
+  "name": "Texas Roadhouse",
+  "country": "USA",
+  "city": "Louisville, KY",
+  "area": "Middletown, 13321 Shelbyville Road",
+  "cuisine": "American steakhouse",
+  "contact_type": "phone",
+  "contact": "502-253-0085",
+  "halal": null,
+  "halal_note": "Halal not stated on official pages checked",
+  "menu": [],
+  "source_urls": [
+   "https://www.texasroadhouse.com/locations/498-middletownky",
+   "https://www.texasroadhouse.com/location/498-middletownky/digital-menu"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13",
+  "notes": "Famous for hand-cut steaks, fall-off-the-bone ribs and fresh-baked bread. PARTIAL: official digital menu page did not expose item prices in text fetch, so no menu prices included rather than using unofficial sources."
+ },
+ {
+  "name": "Portillo's",
+  "country": "USA",
+  "city": "Chicago, IL",
+  "area": "River North / Ontario St, 100 W. Ontario St.",
+  "cuisine": "Chicago street food (hot dogs, Italian beef)",
+  "contact_type": "phone",
+  "contact": "(312) 587-8910",
+  "halal": null,
+  "halal_note": "Halal not stated on official pages checked",
+  "menu": [
+   {
+    "name": "Italian Beef Sandwich Kit (Serves 8-10) - nationwide shipping",
+    "price_usd": 96.99
+   },
+   {
+    "name": "Italian Beef Sandwich Kit (Serves 16-20) - nationwide shipping",
+    "price_usd": 196.99
+   },
+   {
+    "name": "Chicago Style Hot Dog Kit (10 Hot Dogs) - nationwide shipping",
+    "price_usd": 79.99
+   },
+   {
+    "name": "Chicago Style Hot Dog Kit (50 Hot Dogs) - nationwide shipping",
+    "price_usd": 199.99
+   }
+  ],
+  "source_urls": [
+   "https://locations.portillos.com/chicago",
+   "https://www.portillos.com/italian-beef-sandwich-kit-serves-8-10-/",
+   "https://www.portillos.com/italian-beef-20-sandwiches",
+   "https://www.portillos.com/chicago-style-hot-dog-kit-10-hot-dogs-/",
+   "https://www.portillos.com/chicago-style-hot-dog-kit-50-hot-dogs-/"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13",
+  "notes": "Famous for Chicago-style hot dogs, Italian beef sandwiches and chocolate cake shake. PARTIAL: official online-order menu did not expose in-store item prices in text fetch; only official nationwide-shipping kit prices found, not regular restaurant menu prices."
+ },
+ {
+  "name": "Lou Malnati's Pizzeria",
+  "country": "USA",
+  "city": "Chicago, IL",
+  "area": "River North, 439 North Wells Street",
+  "cuisine": "Chicago deep-dish pizza",
+  "contact_type": "phone",
+  "contact": "(312) 828-9800",
+  "halal": null,
+  "halal_note": "Halal not stated on official pages checked",
+  "menu": [],
+  "source_urls": [
+   "https://www.loumalnatis.com/chicago-river-north/",
+   "https://order.loumalnatis.com/menu/74220806-95a4-4d0c-80cb-0a2906cb93fc/5e7d2955-407b-46ed-ab58-7bc66bb744ca#menu-content"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13",
+  "notes": "Famous for legendary Chicago-style deep-dish pizza on Buttercrust since 1971. PARTIAL: official order menu listed items without prices in text fetch, so no menu prices included rather than using unofficial sources."
+ },
+ {
+  "name": "Buffalo Wild Wings",
+  "country": "USA",
+  "city": "Chicago, IL",
+  "area": "W Rogers Park, 7131 North Western Avenue (Buffalo Wild Wings GO)",
+  "cuisine": "American, chicken wings / sports bar",
+  "contact_type": "phone",
+  "contact": "(312) 854-2838",
+  "halal": null,
+  "halal_note": "Halal not stated on official pages checked",
+  "menu": [
+   {
+    "name": "Pick 6 Meal For Two (starting at)",
+    "price_usd": 19.99
+   }
+  ],
+  "source_urls": [
+   "http://www.buffalowildwings.com/locations/us/il/chicago/7131-north-western-avenue/sports-bar-1924?utm_source=extnet&utm_medium=yext&y_source=1_MjAyNDM1MjU5My01NTMtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+   "https://www.buffalowildwings.com/menu/categories/value-bundles/pick-6-meal-for-two/",
+   "https://www.buffalowildwings.com/menu/categories/value-bundles/"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13",
+  "notes": "Famous as a sports bar for Buffalo-style bone-in and boneless wings with many sauces. PARTIAL: official menu pages listed items without prices in text fetch except Pick 6 Meal For Two starting price, so fewer than 6 priced items verified."
+ },
+ {
+  "area": "South Nashville, 5814 Nolensville Pike",
+  "city": "Nashville",
+  "contact": "(615) 810-9388",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "Nashville hot chicken / Southern fried chicken",
+  "halal": null,
+  "halal_note": "Halal not stated on the official source checked.",
+  "menu": [],
+  "name": "Prince's Hot Chicken",
+  "notes": "Famous as the originator of Nashville hot chicken. Partial: official contact verified, but the official menu is a PNG image whose prices could not be text-extracted/verified directly, so no menu prices are listed rather than copying third-party prices.",
+  "source_urls": [
+   "https://www.princeshotchicken.com/locations",
+   "https://www.princeshotchicken.com/s/South-Menu.png"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "East Austin, 900 E 11th Street",
+  "city": "Austin",
+  "contact": "(512) 653-1187",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "Central Texas barbecue",
+  "halal": null,
+  "halal_note": "Halal not stated on the official source checked.",
+  "menu": [],
+  "name": "Franklin Barbecue",
+  "notes": "Famous for USDA Prime brisket and hours-long lunch lines until sold out. Partial: official contact verified, but the official menu page text extraction contained no item prices, so no menu prices are listed rather than copying third-party prices.",
+  "source_urls": [
+   "https://franklinbbq.com/menu",
+   "https://franklinbbq.com/contact",
+   "https://preorder.franklinbbq.com/"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "Greenwich Village, 7 Carmine Street",
+  "city": "New York City",
+  "contact": "(212) 366-1182",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "New York-style pizza",
+  "halal": null,
+  "halal_note": "Halal not stated on the official source checked.",
+  "menu": [
+   {
+    "name": "Cheese Pizza",
+    "price_usd": 28.0
+   },
+   {
+    "name": "Cheese Pizza with One Topping",
+    "price_usd": 32.0
+   },
+   {
+    "name": "Fresh Mozzarella Pizza",
+    "price_usd": 32.0
+   },
+   {
+    "name": "Sicilian Square Cheese Pizza",
+    "price_usd": 32.0
+   },
+   {
+    "name": "White Cheese Pizza",
+    "price_usd": 32.0
+   },
+   {
+    "name": "Veggie Pizza",
+    "price_usd": 34.0
+   },
+   {
+    "name": "Meat Lover Pizza",
+    "price_usd": 36.0
+   },
+   {
+    "name": "Marinara (cheese-less)",
+    "price_usd": 26.0
+   }
+  ],
+  "name": "Joe's Pizza",
+  "notes": "Famous Greenwich Village New York slice shop; menu prices are from the online-order page linked from Joe's official locations page for 7 Carmine Street.",
+  "source_urls": [
+   "http://www.joespizzanyc.com/locations",
+   "https://slicelife.com/restaurants/ny/new-york/10014/joe-s-pizza-7-carmine-st-7-new-york/menu"
+  ],
+  "status": "verified",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "French Market, 800 Decatur Street",
+  "city": "New Orleans",
+  "contact": "(504) 587-0833",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "Coffee stand / beignets and café au lait",
+  "halal": null,
+  "halal_note": "Halal not stated on the official source checked.",
+  "menu": [
+   {
+    "name": "Beignets (3 pieces to an order)",
+    "price_usd": 4.53
+   },
+   {
+    "name": "Café au Lait - Hot, Regular",
+    "price_usd": 3.6
+   },
+   {
+    "name": "Black Coffee & Chicory - Hot, Regular",
+    "price_usd": 3.6
+   },
+   {
+    "name": "Café au Lait - Iced, Regular",
+    "price_usd": 5.43
+   },
+   {
+    "name": "Café au Lait - Frozen, Regular",
+    "price_usd": 6.56
+   },
+   {
+    "name": "Hot Chocolate - Regular",
+    "price_usd": 3.6
+   },
+   {
+    "name": "Orange Juice - Regular",
+    "price_usd": 3.6
+   },
+   {
+    "name": "Bottled Water",
+    "price_usd": 3.6
+   }
+  ],
+  "name": "Café du Monde",
+  "notes": "Famous since 1862 for powdered-sugar beignets and coffee with chicory at the French Market.",
+  "source_urls": [
+   "https://shop.cafedumonde.com/cafe/",
+   "https://shop.cafedumonde.com/locations/"
+  ],
+  "status": "verified",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "Strip District, 46 18th Street",
+  "city": "Pittsburgh",
+  "contact": "(412) 263-2142",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "Pittsburgh sandwiches",
+  "halal": null,
+  "halal_note": "Halal not stated on the official source checked.",
+  "menu": [
+   {
+    "name": "Cajun Chicken Sandwich",
+    "price_usd": 9.99
+   },
+   {
+    "name": "Cheese Combo Sandwich",
+    "price_usd": 8.99
+   },
+   {
+    "name": "Family Salad",
+    "price_usd": 16.49
+   },
+   {
+    "name": "Coleslaw Half-Gallon",
+    "price_usd": 7.75
+   },
+   {
+    "name": "Coleslaw Gallon",
+    "price_usd": 15.0
+   }
+  ],
+  "name": "Primanti Bros.",
+  "notes": "Famous since 1933 for sandwiches piled with fries and coleslaw inside. Partial: official Strip District contact verified, but only 5 menu prices could be verified from the official order.primantibros.com source (McIntyre Square, Pittsburgh), below the 6-item verified threshold.",
+  "source_urls": [
+   "https://restaurants.primantibros.com/locations/pa/pittsburgh/46-18th-street",
+   "https://order.primantibros.com/menu/primanti-bros-mcintyre-square/products/116265593"
+  ],
+  "status": "partial",
+  "verified_date": "2026-12-13"
+ },
+ {
+  "area": "Hollywood, 709 N La Brea Ave",
+  "city": "Los Angeles",
+  "contact": "(323) 931-4223",
+  "contact_type": "phone",
+  "country": "USA",
+  "cuisine": "Hot dogs and burgers",
+  "halal": null,
+  "halal_note": "Halal not stated on the official source checked.",
+  "menu": [
+   {
+    "name": "Pink's Famous Chili Dog",
+    "price_usd": 8.5
+   },
+   {
+    "name": "Chili Cheese Dog",
+    "price_usd": 9.5
+   },
+   {
+    "name": "Guadalajara Dog",
+    "price_usd": 9.5
+   },
+   {
+    "name": "Chicago Polish Dog",
+    "price_usd": 11.95
+   },
+   {
+    "name": "Polish Pastrami Dog",
+    "price_usd": 12.95
+   },
+   {
+    "name": "Sunset Blvd. Dog",
+    "price_usd": 7.5
+   },
+   {
+    "name": "Turkey Dog",
+    "price_usd": 6.95
+   },
+   {
+    "name": "Pink's Chili Burger",
+    "price_usd": 8.95
+   }
+  ],
+  "name": "Pink's Hot Dogs",
+  "notes": "Famous Hollywood hot-dog stand since 1939, known for chili dogs and celebrity-named dogs.",
+  "source_urls": [
+   "https://www.pinkshollywood.com/menu/",
+   "https://www.pinkshollywood.com/contact/"
+  ],
+  "status": "verified",
+  "verified_date": "2026-12-13"
+ }
+]
